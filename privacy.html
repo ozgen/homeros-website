@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" data-i18n-title="meta.privacyTitle" data-i18n-description="meta.privacyDescription">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — HOMEROS</title>
+  <meta name="description" content="How HOMEROS handles your documents, narration and listening data.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="./privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy Policy — HOMEROS">
+  <meta property="og:description" content="How HOMEROS handles your documents, narration and listening data.">
+  <meta property="og:image" content="assets/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
+        <span class="logo-text">HOMEROS</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-attr="aria-label:common.languageLabel">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="tr">TR</option>
+        </select>
+        <button class="icon-btn" id="theme-toggle" type="button">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n-attr="aria-label:common.menuOpen">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <section class="page-banner">
+        <h1 data-i18n="privacy.heroTitle">Privacy Policy</h1>
+        <p data-i18n="privacy.heroSubtitle">Review how HOMEROS handles your information and the choices available to you.</p>
+      </section>
+
+      <section>
+        <span class="effective-date"><strong data-i18n="privacy.effectiveDateLabel">Effective date</strong>: <span id="privacy-date">2026-12-25</span></span>
+        <p data-i18n="privacy.intro" style="max-width:40rem;">HOMEROS is designed to work on your device. This page explains what information HOMEROS handles, how it is used, and the choices you have.</p>
+
+        <div class="legal-layout">
+          <nav class="legal-nav" aria-label="Privacy policy sections">
+            <a href="#documents" data-i18n="privacy.nav.documents">Documents</a>
+            <a href="#narration" data-i18n="privacy.nav.narration">AI narration</a>
+            <a href="#audio-cache" data-i18n="privacy.nav.audioCache">Audio & caching</a>
+            <a href="#listening-history" data-i18n="privacy.nav.listeningHistory">Listening activity</a>
+            <a href="#preferences" data-i18n="privacy.nav.preferences">Preferences</a>
+            <a href="#notifications" data-i18n="privacy.nav.notifications">Notifications</a>
+            <a href="#deletion" data-i18n="privacy.nav.deletion">Data deletion</a>
+            <a href="#third-party" data-i18n="privacy.nav.thirdParty">Third-party components</a>
+            <a href="#network" data-i18n="privacy.nav.network">Network & model downloads</a>
+            <a href="#purchases" data-i18n="privacy.nav.purchases">In-app purchases</a>
+            <a href="#rights" data-i18n="privacy.nav.rights">Your choices</a>
+            <a href="#contact" data-i18n="privacy.nav.contact">Contact</a>
+          </nav>
+
+          <div class="legal-content">
+            <section id="documents">
+              <h2 data-i18n="privacy.sections.documents.title">Documents</h2>
+              <p data-i18n="privacy.sections.documents.body">When you import a document, such as a PDF, HOMEROS stores it in the app's private storage on your device. Documents are not uploaded to a HOMEROS server and are not accessible to us.</p>
+              <h2 data-i18n="privacy.sections.pdfProcessing.title" style="margin-top:1.5rem;">Local PDF processing</h2>
+              <p data-i18n="privacy.sections.pdfProcessing.body">PDFs are opened and read on your device to extract their text for narration and display. This processing happens locally as part of using the app.</p>
+            </section>
+
+            <section id="narration">
+              <h2 data-i18n="privacy.sections.narration.title">On-device AI narration</h2>
+              <p data-i18n="privacy.sections.narration.body">HOMEROS converts your document text into speech using an AI voice model that runs on your device. Your document text and the resulting audio are generated and stay on your device.</p>
+            </section>
+
+            <section id="audio-cache">
+              <h2 data-i18n="privacy.sections.audioCache.title">Audio generation and caching</h2>
+              <p data-i18n="privacy.sections.audioCache.body">Generated narration is cached locally so you do not need to wait for it to be created again each time you listen. Cached audio is removed automatically when no longer needed, such as when you delete the related document, or you can clear it yourself in Settings.</p>
+            </section>
+
+            <section id="listening-history">
+              <h2 data-i18n="privacy.sections.listeningHistory.title">Listening activity</h2>
+              <p data-i18n="privacy.sections.listeningHistory.body">HOMEROS keeps basic information on your device, such as your recent documents and playback position, so you can pick up where you left off, and your listening time if you choose to use daily goals. This information is not uploaded or shared.</p>
+            </section>
+
+            <section id="preferences">
+              <h2 data-i18n="privacy.sections.preferences.title">Application preferences</h2>
+              <p data-i18n="privacy.sections.preferences.body">Settings such as language, appearance, default narrator and playback speed are stored locally on your device so HOMEROS remembers your choices between sessions.</p>
+            </section>
+
+            <section id="notifications">
+              <h2 data-i18n="privacy.sections.notifications.title">Local notifications</h2>
+              <p data-i18n="privacy.sections.notifications.body">If you choose to enable reminders or daily goal notifications, they are scheduled locally on your device. HOMEROS does not use a push notification service for this.</p>
+            </section>
+
+            <section id="deletion">
+              <h2 data-i18n="privacy.sections.deletion.title">Data deletion</h2>
+              <p data-i18n="privacy.sections.deletion.body">You can delete a document, its cached audio and its history at any time from within HOMEROS. Uninstalling the app removes all of its locally stored data from your device.</p>
+            </section>
+
+            <section id="third-party">
+              <h2 data-i18n="privacy.sections.thirdParty.title">Third-party components</h2>
+              <p data-i18n="privacy.sections.thirdParty.body">HOMEROS uses on-device software components to perform tasks such as reading PDF files and generating narration. These components process information locally on your device as part of these features.</p>
+            </section>
+
+            <section id="network">
+              <h2 data-i18n="privacy.sections.network.title">Network connections and model downloads</h2>
+              <p data-i18n="privacy.sections.network.body">HOMEROS connects to the internet to download the AI narration models used to generate speech. This download happens once per voice model. Your documents, extracted text and generated audio are not sent over this connection; it is used only to retrieve the model files.</p>
+            </section>
+
+            <section id="purchases">
+              <h2 data-i18n="privacy.sections.purchases.title">In-app purchases</h2>
+              <p data-i18n="privacy.sections.purchases.body">HOMEROS offers an optional, one-time payment to support its development. All reading and narration features remain available whether or not you choose to make this payment. Payments are processed by Apple through the App Store; HOMEROS does not receive or store your payment card details.</p>
+            </section>
+
+            <section id="rights">
+              <h2 data-i18n="privacy.sections.rights.title">Your choices</h2>
+              <p data-i18n="privacy.sections.rights.body">Because your documents and listening data are stored on your device, you can review, export or delete them at any time from within the app, or remove all of it by uninstalling HOMEROS. If you have questions about your information, contact us below.</p>
+            </section>
+
+            <section id="contact">
+              <h2 data-i18n="privacy.sections.contact.title">Contact</h2>
+              <p data-i18n="privacy.sections.contact.body">If you have questions about this privacy information, you can reach out to our support team:</p>
+              <a href="#" class="contact-email" data-email-link data-email-text>support@example.com</a>
+            </section>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
+        <span class="logo-text">HOMEROS</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="privacy.html" aria-current="page" data-i18n="footer.privacy">Privacy</a></li>
+        <li><a href="support.html" data-i18n="footer.support">Support</a></li>
+        <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+      </ul>
+      <div class="footer-meta">
+        <select class="lang-select" aria-label="Language" data-i18n-attr="aria-label:common.languageLabel">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="tr">TR</option>
+        </select>
+        <span data-copyright>© 2026 HOMEROS. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="locales/en.js"></script>
+  <script src="locales/de.js"></script>
+  <script src="locales/tr.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById("privacy-date").textContent = window.HOMEROS_CONFIG.privacyEffectiveDate;
+  </script>
+</body>
+</html>
