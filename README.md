@@ -5,6 +5,8 @@ AI-powered document reader and audiobook app. Static HTML, CSS and vanilla
 JavaScript, no build step, no backend, no trackers — built to run on GitHub
 Pages.
 
+link: https://ozgen.github.io/homeros-website/index.html
+
 ## Structure
 
 ```text
