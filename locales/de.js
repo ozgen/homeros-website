@@ -2,13 +2,15 @@ window.HOMEROS_LOCALES = window.HOMEROS_LOCALES || {};
 window.HOMEROS_LOCALES.de = {
   meta: {
     homeTitle: "HOMEROS — Geben Sie Ihren Dokumenten eine Stimme",
-    homeDescription: "HOMEROS verwandelt Ihre PDFs in Hörbücher mit natürlichen KI-Stimmen. Offline hören, synchronisierter Text und Erzählerprofile, für iOS.",
+    homeDescription: "HOMEROS wandelt PDFs auf Ihrem Gerät in Sprache um. Entdecken Sie Funktionen und den unabhängigen Veröffentlichungsstatus für iOS und Android.",
     supportTitle: "Support — HOMEROS",
     supportDescription: "Hilfe zu HOMEROS: PDFs importieren, Erzähler, Offline-Wiedergabe und Problemlösungen.",
     privacyTitle: "Datenschutzerklärung — HOMEROS",
     privacyDescription: "Wie HOMEROS mit Ihren Dokumenten, der Vorlesefunktion und Ihren Hördaten umgeht.",
     termsTitle: "Nutzungsbedingungen — HOMEROS",
-    termsDescription: "Die Bedingungen, die bei der Nutzung von HOMEROS gelten.",
+    termsDescription: "Die Bedingungen für die nativen HOMEROS-Apps für iOS und Android.",
+    releasesTitle: "Versionshinweise — HOMEROS",
+    releasesDescription: "Veröffentlichte App-Versionen und ihre Änderungen, getrennt für iOS und Android.",
     notFoundTitle: "Seite nicht gefunden — HOMEROS"
   },
   common: {
@@ -18,6 +20,8 @@ window.HOMEROS_LOCALES.de = {
     themeToggleToLight: "Zum hellen Design wechseln",
     menuOpen: "Menü öffnen",
     menuClose: "Menü schließen",
+    primaryNav: "Hauptnavigation",
+    privacyNav: "Abschnitte der Datenschutzerklärung",
     languageLabel: "Sprache"
   },
   nav: {
@@ -34,8 +38,6 @@ window.HOMEROS_LOCALES.de = {
   hero: {
     headline: "Geben Sie Ihren Dokumenten eine Stimme.",
     subtext: "Verwandeln Sie Ihre PDFs in Hörbücher mit natürlichen KI-Stimmen. Genießen Sie Bücher, Fachtexte und Lernmaterial, wo immer Sie sind.",
-    appStoreComingSoon: "Bald im App Store",
-    androidComingSoon: "Android folgt",
     mockupDocTitle: "Recherchenotizen.pdf",
     mockupParagraph1: "Lesen eröffnet uns neue Ideen, weitere Perspektiven und ein tieferes Verständnis der Welt. Doch es ist nicht immer möglich, sich mit einem Buch hinzusetzen.",
     mockupHighlight: "Genau hier kommt Audio ins Spiel.",
@@ -51,11 +53,11 @@ window.HOMEROS_LOCALES.de = {
     items: {
       naturalNarration: {
         title: "Natürliche KI-Vorlesestimme",
-        desc: "Hochwertige, lebensnahe KI-Stimmen, die sich stundenlang angenehm anhören."
+        desc: "Hören Sie Ihre Dokumente mit KI-Stimmen, die auf Ihrem Gerät erzeugt werden."
       },
       offlineListening: {
         title: "Offline hören",
-        desc: "Wandeln Sie Ihre PDFs um und hören Sie sie später ohne Internetverbindung."
+        desc: "Nach dem Download des Sprachmodells können Sie ohne Internetverbindung Sprache erzeugen und hören."
       },
       textHighlighting: {
         title: "Synchrone Texthervorhebung",
@@ -83,7 +85,7 @@ window.HOMEROS_LOCALES.de = {
       },
       languages: {
         title: "Deutsch, Englisch und Türkisch",
-        desc: "Nutzen Sie HOMEROS auf Deutsch, Englisch oder Türkisch, weitere Sprachen folgen."
+        desc: "Nutzen Sie HOMEROS auf Deutsch, Englisch oder Türkisch."
       }
     }
   },
@@ -94,7 +96,7 @@ window.HOMEROS_LOCALES.de = {
   },
   support: {
     heroTitle: "Wie können wir helfen?",
-    heroSubtitle: "Finden Sie Antworten auf häufige Fragen oder wenden Sie sich an unser Team.",
+    heroSubtitle: "Hilfe zu HOMEROS für iOS und Android. Funktionen und Bedienelemente können sich je nach Plattform unterscheiden.",
     emailButton: "Support per E-Mail",
     faqTitle: "Häufig gestellte Fragen",
     categories: {
@@ -105,11 +107,11 @@ window.HOMEROS_LOCALES.de = {
     faq: {
       start: {
         q: "Wie starte ich mit HOMEROS?",
-        a: "Nach der Installation von HOMEROS führt Sie die Einrichtung durch die Wahl einer Standardsprache und eines Standard-Erzählers. Im Tab Start können Sie danach ein PDF importieren oder Text einfügen, um Ihr erstes Dokument anzulegen."
+        a: "Tippe unter iOS auf „Loslegen“. Um die Sprachausgabe zu aktivieren, lies und akzeptiere die KI-Modellbedingungen. Lade dann ein Sprachmodell herunter und wähle eine Stimme. Du kannst auch ohne Sprachausgabe fortfahren. Auf der Startseite kannst du ein PDF importieren oder Text einfügen."
       },
       importPdf: {
         q: "Wie importiere ich ein PDF?",
-        a: "Tippen Sie im Tab Start auf PDF importieren und wählen Sie eine Datei aus „Dateien“, iCloud Drive oder einem anderen Anbieter auf Ihrem Gerät. HOMEROS kopiert das Dokument in Ihre Bibliothek, die Originaldatei bleibt unverändert."
+        a: "Wählen Sie im Tab Start die Option PDF importieren und dann eine Datei über die Dateiauswahl Ihres Geräts. Unter iOS sind dies zum Beispiel Dateien oder iCloud Drive, unter Android ein verfügbarer Dokumentanbieter. Die Originaldatei bleibt unverändert."
       },
       narrators: {
         q: "Wie wähle und passe ich einen Erzähler an?",
@@ -117,7 +119,7 @@ window.HOMEROS_LOCALES.de = {
       },
       offline: {
         q: "Kann ich offline hören?",
-        a: "Ja. Sobald die Vorlesefunktion für ein Dokument einmal erzeugt wurde, können Sie es ohne Internetverbindung anhören. Eine Verbindung wird nur beim ersten Mal benötigt, um das KI-Sprachmodell herunterzuladen."
+        a: "Ja. Nach dem Download und der Vorbereitung des Sprachmodells kann HOMEROS die Sprachausgabe offline erzeugen und abspielen. Eine Verbindung ist erneut nötig, wenn das Modell gelöscht wurde oder neu heruntergeladen werden muss."
       },
       background: {
         q: "Läuft die Wiedergabe im Hintergrund oder am Sperrbildschirm weiter?",
@@ -125,7 +127,7 @@ window.HOMEROS_LOCALES.de = {
       },
       modelInit: {
         q: "Die KI-Stimme bleibt bei der Vorbereitung hängen. Was kann ich tun?",
-        a: "Beim ersten Einsatz eines Erzählers lädt HOMEROS dessen Sprachmodell herunter und bereitet es vor, was bei einer langsameren Verbindung einen Moment dauern kann. Wenn die Vorbereitung nicht abschließt, prüfen Sie Ihre Internetverbindung, schließen Sie HOMEROS und öffnen Sie die App erneut. Besteht das Problem weiterhin, wenden Sie sich bitte an den Support."
+        a: "HOMEROS lädt das Sprachmodell vor der ersten Nutzung herunter und bereitet es vor. Prüfen Sie Ihre Internetverbindung und den freien Speicherplatz, wenn die Vorbereitung nicht abschließt. Schließen und öffnen Sie HOMEROS erneut. Besteht das Problem weiter, kontaktieren Sie den Support."
       },
       importTrouble: {
         q: "Mein Dokument lässt sich nicht importieren. Was kann ich tun?",
@@ -133,7 +135,7 @@ window.HOMEROS_LOCALES.de = {
       },
       reportProblem: {
         q: "Wie melde ich ein Problem oder wünsche mir eine neue Funktion?",
-        a: "Senden Sie uns eine E-Mail mit einer kurzen Beschreibung dessen, was passiert ist oder was Sie sich wünschen. Screenshots und die genauen Schritte helfen uns immer weiter."
+        a: "Senden Sie dem Support Ihre Plattform (iOS oder Android), App-Version, Gerät, Betriebssystemversion und die Schritte zum Nachstellen des Problems. Entfernen Sie private Dokumentinhalte aus Screenshots, bevor Sie diese teilen."
       }
     }
   },
@@ -141,7 +143,7 @@ window.HOMEROS_LOCALES.de = {
     heroTitle: "Datenschutzerklärung",
     heroSubtitle: "Erfahren Sie, wie HOMEROS mit Ihren Informationen umgeht und welche Möglichkeiten Sie haben.",
     effectiveDateLabel: "Gültig ab",
-    intro: "HOMEROS ist darauf ausgelegt, auf Ihrem Gerät zu arbeiten. Diese Seite erklärt, welche Informationen HOMEROS verarbeitet, wie sie genutzt werden und welche Wahlmöglichkeiten Sie haben.",
+    intro: "Diese Erklärung gilt für die nativen HOMEROS-Apps für iOS und Android. Dokumente und Sprachausgabe werden auf Ihrem Gerät verarbeitet. Unterschiede zwischen den Plattformen sind unten beschrieben.",
     nav: {
       documents: "Dokumente",
       narration: "KI-Vorlesefunktion",
@@ -152,7 +154,7 @@ window.HOMEROS_LOCALES.de = {
       deletion: "Löschen von Daten",
       thirdParty: "Komponenten von Drittanbietern",
       network: "Netzwerk & Modell-Downloads",
-      purchases: "In-App-Käufe",
+      access: "Kostenlose iOS-Version",
       rights: "Ihre Wahlmöglichkeiten",
       contact: "Kontakt"
     },
@@ -171,7 +173,7 @@ window.HOMEROS_LOCALES.de = {
       },
       audioCache: {
         title: "Audioerzeugung und Zwischenspeicherung",
-        body: "Erzeugte Vorlesetexte werden lokal zwischengespeichert, damit sie beim nächsten Hören nicht erneut erstellt werden müssen. Zwischengespeicherte Audiodaten werden automatisch entfernt, sobald sie nicht mehr benötigt werden, etwa beim Löschen des zugehörigen Dokuments, oder Sie können sie selbst in den Einstellungen löschen."
+        body: "Erzeugte Sprachausgabe wird zur Wiederverwendung auf Ihrem Gerät zwischengespeichert. Der Zwischenspeicher kann bei Bedarf verworfen und neu erzeugt werden. Die Bedienelemente dafür unterscheiden sich zwischen iOS und Android."
       },
       listeningHistory: {
         title: "Höraktivität",
@@ -183,11 +185,11 @@ window.HOMEROS_LOCALES.de = {
       },
       notifications: {
         title: "Lokale Benachrichtigungen",
-        body: "Wenn Sie Erinnerungen oder Benachrichtigungen zu Tageszielen aktivieren, werden diese lokal auf Ihrem Gerät geplant. HOMEROS nutzt dafür keinen Push-Benachrichtigungsdienst."
+        body: "Unter iOS werden optionale Erinnerungen und Benachrichtigungen zu Ziel- oder Sitzungsabschlüssen mit Ihrer Erlaubnis lokal geplant. Android nutzt eine Medienbenachrichtigung für die Wiedergabesteuerung und bietet derzeit keine täglichen Erinnerungen oder Zielbenachrichtigungen. HOMEROS nutzt für diese Funktionen keinen entfernten Push-Dienst."
       },
       deletion: {
         title: "Löschen von Daten",
-        body: "Sie können ein Dokument, dessen zwischengespeicherte Audiodaten und seinen Verlauf jederzeit innerhalb von HOMEROS löschen. Das Deinstallieren der App entfernt alle lokal gespeicherten Daten von Ihrem Gerät."
+        body: "Importierte Dokumente können Sie in der App löschen. Um lokale App-Daten zu entfernen, löschen Sie die App unter iOS (beim Auslagern bleiben App-Daten erhalten) oder löschen Sie den App-Speicher beziehungsweise deinstallieren Sie die App unter Android. Originaldateien bei Ihrem Dokumentanbieter und Gerätesicherungen werden getrennt verwaltet."
       },
       thirdParty: {
         title: "Komponenten von Drittanbietern",
@@ -195,15 +197,19 @@ window.HOMEROS_LOCALES.de = {
       },
       network: {
         title: "Netzwerkverbindungen und Modell-Downloads",
-        body: "HOMEROS stellt eine Internetverbindung her, um die KI-Sprachmodelle herunterzuladen, die für die Sprachausgabe verwendet werden. Dieser Download erfolgt einmal pro Stimmmodell. Ihre Dokumente, der extrahierte Text und erzeugte Audiodaten werden über diese Verbindung nicht übertragen; sie dient ausschließlich dem Abruf der Modelldateien."
+        body: "HOMEROS lädt Sprachmodelldateien von Hugging Face und dessen Auslieferungsinfrastruktur herunter. Der Downloadanbieter erhält Verbindungsinformationen wie Ihre IP-Adresse. Dokumente, extrahierter Text und erzeugte Audiodaten werden für die Sprachausgabe nicht hochgeladen. Nach dem Löschen des Modells oder bei Updates können erneute Downloads nötig sein.",
+        iosMetadata: "Bei iOS-Modelldownloads erhalten Hugging Face und dessen Auslieferungsanbieter deine IP-Adresse, die angeforderten Modell- oder Sprachdateipfade und übliche Verbindungsheader. Hugging Face beschreibt Dienstprotokolle und Downloadanalysen einschließlich ungefährer Länder- oder Regionsangaben. Dokumente, Dokumenttitel, Hörverlauf und erzeugte Audiodaten werden mit diesen Downloadanfragen nicht gesendet.",
+        retention: "Hugging Face nennt allgemeine Aufbewahrungskriterien für Dienste, Sicherheit und berechtigte Interessen. In den geprüften Quellen wird keine bestimmte Aufbewahrungsdauer für anonyme öffentliche Modelldownload-Protokolle genannt. Anonyme Downloads werden hier nicht als von der Protokollierung ausgenommen behandelt. Siehe die Datenschutzerklärung und die Dokumentation zu Downloadanalysen des Anbieters.",
+        providerPrivacy: "Datenschutzerklärung von Hugging Face",
+        providerAnalytics: "Downloadanalysen von Hugging Face"
       },
-      purchases: {
-        title: "In-App-Käufe",
-        body: "HOMEROS bietet eine optionale, einmalige Zahlung an, um die Weiterentwicklung zu unterstützen. Alle Lese- und Vorlesefunktionen bleiben unabhängig davon verfügbar, ob Sie diese Zahlung leisten. Zahlungen werden von Apple über den App Store abgewickelt; HOMEROS erhält oder speichert keine Ihrer Zahlungsdaten."
+      access: {
+        title: "Kostenlose iOS-Version",
+        body: "Die iOS-Version bietet keine In-App-Käufe oder Abonnements an und fordert oder verarbeitet keine Zahlungsinformationen."
       },
       rights: {
         title: "Ihre Wahlmöglichkeiten",
-        body: "Da Ihre Dokumente und Hördaten auf Ihrem Gerät gespeichert sind, können Sie sie jederzeit innerhalb der App einsehen, exportieren oder löschen, oder alle Daten durch Deinstallieren von HOMEROS entfernen. Bei Fragen zu Ihren Informationen wenden Sie sich bitte an uns."
+        body: "Sie können Ihre Bibliothek in der App einsehen und Dokumente löschen. Hinweise zum Entfernen lokaler App-Daten finden Sie oben unter Löschen von Daten. Wenn Sie dem Support schreiben, erhalten wir die E-Mail-Adresse, Nachricht und Anhänge, die Sie senden. Senden Sie private Dokumente nur, wenn sie zur Bearbeitung Ihrer Anfrage nötig sind."
       },
       contact: {
         title: "Kontakt",
@@ -213,12 +219,12 @@ window.HOMEROS_LOCALES.de = {
   },
   terms: {
     heroTitle: "Nutzungsbedingungen",
-    heroSubtitle: "Die Bedingungen, die bei der Nutzung von HOMEROS gelten.",
+    heroSubtitle: "Die Bedingungen für die nativen HOMEROS-Apps für iOS und Android.",
     effectiveDateLabel: "Gültig ab",
     sections: {
       personalUse: {
-        title: "Persönliche Nutzung",
-        body: "HOMEROS ist für Ihre persönliche, nicht kommerzielle Nutzung bestimmt, um Ihre eigenen Dokumente zu lesen und anzuhören."
+        title: "HOMEROS nutzen",
+        body: "HOMEROS für iOS kann kostenlos geladen und genutzt werden. Alle aktuellen Funktionen sind ohne Zahlung oder monetarisierungsbedingte Dokumentlimits verfügbar. Importiere nur Dokumente, die du verwenden darfst."
       },
       yourDocuments: {
         title: "Ihre Dokumente",
@@ -236,9 +242,9 @@ window.HOMEROS_LOCALES.de = {
         title: "Verfügbarkeit der App",
         body: "HOMEROS wird ohne Gewähr bereitgestellt. Funktionen können im Laufe der Zeit geändert, verbessert oder eingestellt werden, eine unterbrechungsfreie Verfügbarkeit wird nicht zugesichert."
       },
-      purchases: {
-        title: "Käufe",
-        body: "Jede optionale In-App-Zahlung wird von Apple über den App Store abgewickelt und unterliegt Apples eigenen Bedingungen und Rückerstattungsregeln. HOMEROS bietet derzeit keine Abonnements an."
+      access: {
+        title: "Kostenlose iOS-Version",
+        body: "Die iOS-Version enthält keine In-App-Käufe, Abonnements oder Werbung. Ein Konto oder eine Anmeldung ist nicht erforderlich."
       },
       contact: {
         title: "Kontakt",
@@ -246,9 +252,45 @@ window.HOMEROS_LOCALES.de = {
       }
     }
   },
+  release: {
+    title: "Versionshinweise",
+    subtitle: "Veröffentlichte App-Versionen und ihre Änderungen, getrennt für iOS und Android.",
+    platformStatus: "Plattformstatus",
+    history: "Versionsverlauf",
+    empty: "Es wurden noch keine öffentlichen Versionen angekündigt.",
+    version: "Version",
+    platforms: {
+      ios: "iOS",
+      android: "Android"
+    },
+    statuses: {
+      "coming-soon": "Demnächst",
+      "beta-testing": "Im Betatest",
+      available: "Verfügbar"
+    },
+    download: {
+      ios: "Im App Store laden",
+      android: "Bei Google Play herunterladen"
+    }
+  },
   notFound: {
     heading: "Seite nicht gefunden",
     body: "Die gesuchte Seite existiert nicht oder wurde verschoben.",
     backHome: "Zurück zu HOMEROS"
+  },
+  compliance: {
+    "title": "Drittanbieterlizenzen",
+    "intro": "HOMEROS verwendet Supertonic 3 von Supertone, von FluidInference in Core ML konvertiert, über das FluidAudio-SDK. Fehlende Modell- und Stimmprofildateien werden von Hugging Face geladen. Die Sprachsynthese erfolgt auf deinem Gerät. Die Modelllizenz ist von der SDK-Lizenz getrennt.",
+    "offlineNotices": "Unter iOS findest du die vollständigen Lizenztexte offline unter Einstellungen → Nutzungsbedingungen → Lizenzhinweise Dritter.",
+    "termsTitle": "KI-Modelllizenz und Nutzungsbeschränkungen",
+    "termsBody": "Für die Nutzung von Supertonic 3 und seinen Core-ML-Ableitungen in HOMEROS gilt die vollständige BigScience-Open-RAIL-M-Lizenz vom 18. August 2022, einschließlich Absatz 5 und aller Beschränkungen in Anhang A. Du musst diese Beschränkungen einhalten und erzeugte Sprache beim Präsentieren oder Teilen ausdrücklich und verständlich als maschinell erzeugt kennzeichnen. Importiere nur Dokumente, die du verwenden darfst. Der englische Originaltext unten hat Vorrang vor erläuternden Übersetzungen.",
+    "link": "Vollständige Lizenzen und Hinweise lesen",
+    "original": "Originaler Lizenztext (Englisch)",
+    "notices": "Modelle und Bibliotheken",
+    "rust": "Hinweise zu Rust-Abhängigkeiten",
+    "scope": "Die Originaltexte und Urheberrechtshinweise stehen unten in ihrer ursprünglichen Sprache. Rust-Versionen entsprechen der veröffentlichten Lockdatei von text-processing-rs. Eine Unterstützung durch die Originalprojekte wird nicht behauptet.",
+    "provider": "Unter iOS nutzt die Sprachsynthese Supertonic 3 von Supertone, von FluidInference in Core ML konvertiert, über FluidAudio 0.18.8. Modelle und Stimmprofile werden direkt aus dem Hugging-Face-Repository FluidInference/supertonic-3-coreml und dessen Auslieferungsinfrastruktur geladen. Lizenzinformationen sind unten verlinkt. Für diese Sprachsynthese wird keine externe KI-Inferenz-API verwendet.",
+    "privacyTitle": "KI-Modell: Herkunft und Lizenzen",
+    "providerPrivacy": "Datenschutzrichtlinie des Downloadanbieters"
   }
 };

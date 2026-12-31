@@ -2,13 +2,15 @@ window.HOMEROS_LOCALES = window.HOMEROS_LOCALES || {};
 window.HOMEROS_LOCALES.tr = {
   meta: {
     homeTitle: "HOMEROS — Belgelerinize bir ses verin",
-    homeDescription: "HOMEROS, PDF dosyalarınızı doğal yapay zeka sesleriyle sesli kitaplara dönüştürür. Çevrimdışı dinleme, eşzamanlı metin takibi ve anlatıcı profilleri, iOS için.",
+    homeDescription: "HOMEROS, PDF dosyalarını cihazınızda sese dönüştürür. Özellikleri ve bağımsız iOS ve Android yayın durumlarını inceleyin.",
     supportTitle: "Destek — HOMEROS",
     supportDescription: "HOMEROS hakkında yardım: PDF içe aktarma, anlatıcılar, çevrimdışı dinleme ve sorun giderme.",
     privacyTitle: "Gizlilik Politikası — HOMEROS",
     privacyDescription: "HOMEROS'un belgelerinizi, seslendirmeyi ve dinleme verilerinizi nasıl ele aldığı.",
     termsTitle: "Kullanım Koşulları — HOMEROS",
-    termsDescription: "HOMEROS'u kullanırken geçerli olan koşullar.",
+    termsDescription: "iOS ve Android için yerel HOMEROS uygulamalarında geçerli koşullar.",
+    releasesTitle: "Sürüm notları — HOMEROS",
+    releasesDescription: "iOS ve Android için ayrı olarak listelenen yayınlanmış uygulama sürümleri ve değişiklikleri.",
     notFoundTitle: "Sayfa bulunamadı — HOMEROS"
   },
   common: {
@@ -18,6 +20,8 @@ window.HOMEROS_LOCALES.tr = {
     themeToggleToLight: "Açık temaya geç",
     menuOpen: "Menüyü aç",
     menuClose: "Menüyü kapat",
+    primaryNav: "Ana gezinme",
+    privacyNav: "Gizlilik politikası bölümleri",
     languageLabel: "Dil"
   },
   nav: {
@@ -34,8 +38,6 @@ window.HOMEROS_LOCALES.tr = {
   hero: {
     headline: "Belgelerinize bir ses verin.",
     subtext: "PDF dosyalarınızı doğal yapay zeka sesleriyle sesli kitaplara dönüştürün. Kitapların, teknik belgelerin ve ders materyallerinin keyfini nerede olursanız olun çıkarın.",
-    appStoreComingSoon: "Yakında App Store'da",
-    androidComingSoon: "Android yakında",
     mockupDocTitle: "Araştırma Notları.pdf",
     mockupParagraph1: "Okumak bize yeni fikirlere, daha geniş bakış açılarına ve dünyayı daha derinden anlamaya erişim sağlar. Ama her zaman oturup bir kitap okumak mümkün olmayabilir.",
     mockupHighlight: "İşte tam burada sese ihtiyaç duyarsınız.",
@@ -51,11 +53,11 @@ window.HOMEROS_LOCALES.tr = {
     items: {
       naturalNarration: {
         title: "Doğal yapay zeka seslendirmesi",
-        desc: "Saatlerce dinlemesi keyifli, yüksek kaliteli ve gerçekçi yapay zeka sesleri."
+        desc: "Belgelerinizi cihazınızda oluşturulan yapay zeka sesleriyle dinleyin."
       },
       offlineListening: {
         title: "Çevrimdışı dinleme",
-        desc: "PDF dosyalarınızı dönüştürün ve internet bağlantısı olmadan dinleyin."
+        desc: "Ses modelini indirdikten sonra internet bağlantısı olmadan seslendirme oluşturun ve dinleyin."
       },
       textHighlighting: {
         title: "Eşzamanlı metin vurgulama",
@@ -83,7 +85,7 @@ window.HOMEROS_LOCALES.tr = {
       },
       languages: {
         title: "İngilizce, Almanca ve Türkçe",
-        desc: "HOMEROS'u İngilizce, Almanca veya Türkçe kullanın, yeni diller yolda."
+        desc: "HOMEROS’u İngilizce, Almanca veya Türkçe kullanın."
       }
     }
   },
@@ -94,7 +96,7 @@ window.HOMEROS_LOCALES.tr = {
   },
   support: {
     heroTitle: "Nasıl yardımcı olabiliriz?",
-    heroSubtitle: "Sık sorulan soruların yanıtlarını bulun veya ekibimizle iletişime geçin.",
+    heroSubtitle: "iOS ve Android için HOMEROS desteği. Özellikler ve kontroller platforma göre farklılık gösterebilir.",
     emailButton: "E-posta ile destek",
     faqTitle: "Sık sorulan sorular",
     categories: {
@@ -105,11 +107,11 @@ window.HOMEROS_LOCALES.tr = {
     faq: {
       start: {
         q: "HOMEROS'a nasıl başlarım?",
-        a: "HOMEROS'u yükledikten sonra kurulum rehberi sizi varsayılan bir anlatıcı ve dil seçmeniz için yönlendirir. Ardından Ana Sayfa sekmesinden bir PDF içe aktarabilir veya metin yapıştırarak ilk belgenizi oluşturabilirsiniz."
+        a: "iOS’ta ilk kurulum ekranını açın. Sesli anlatımı etkinleştirmek için yapay zekâ model koşullarını okuyup kabul edin, ardından ses modelini indirin ve bir anlatıcı seçin. Sesli anlatım olmadan da devam edebilirsiniz. Ana ekrandan bir PDF içe aktarabilir veya metin yapıştırabilirsiniz."
       },
       importPdf: {
         q: "Bir PDF'i nasıl içe aktarırım?",
-        a: "Ana Sayfa sekmesinde PDF İçe Aktar'a dokunun ve cihazınızdaki Dosyalar, iCloud Drive veya başka bir sağlayıcıdan bir dosya seçin. HOMEROS belgeyi kitaplığınıza kopyalar, orijinal dosyaya dokunulmaz."
+        a: "Ana Sayfa sekmesinde PDF İçe Aktar’ı seçin, ardından cihazınızın dosya seçicisinden bir dosya seçin. iOS’ta Dosyalar veya iCloud Drive, Android’de mevcut bir belge sağlayıcısı kullanılabilir. Orijinal dosya değişmez."
       },
       narrators: {
         q: "Bir anlatıcıyı nasıl seçer ve özelleştiririm?",
@@ -117,7 +119,7 @@ window.HOMEROS_LOCALES.tr = {
       },
       offline: {
         q: "Çevrimdışı dinleyebilir miyim?",
-        a: "Evet. Bir belgenin seslendirmesi bir kez oluşturulduktan sonra, internet bağlantısı olmadan dinleyebilirsiniz. Bağlantı yalnızca ilk kullanımda, yapay zeka ses modelini indirmek için gereklidir."
+        a: "Evet. Ses modeli indirilip hazırlandıktan sonra HOMEROS çevrimdışı seslendirme oluşturabilir ve oynatabilir. Model silinirse veya yeniden indirilmesi gerekirse tekrar bağlantı gerekir."
       },
       background: {
         q: "Oynatma arka planda veya kilit ekranında devam eder mi?",
@@ -125,7 +127,7 @@ window.HOMEROS_LOCALES.tr = {
       },
       modelInit: {
         q: "Yapay zeka sesi hazırlanırken takılı kalıyor. Ne yapmalıyım?",
-        a: "Bir anlatıcıyı ilk kullandığınızda HOMEROS, o sesin modelini indirir ve hazırlar; bu işlem yavaş bir bağlantıda biraz zaman alabilir. Hazırlık tamamlanmazsa internet bağlantınızı kontrol edin, ardından HOMEROS'u kapatıp yeniden açarak tekrar deneyin. Sorun devam ederse aşağıdan destek ekibimizle iletişime geçin."
+        a: "HOMEROS, ilk kullanımdan önce ses modelini indirir ve hazırlar. Hazırlık tamamlanmazsa internet bağlantınızı ve kullanılabilir depolama alanını kontrol edin. HOMEROS’u kapatıp yeniden açarak tekrar deneyin. Sorun devam ederse destekle iletişime geçin."
       },
       importTrouble: {
         q: "Belgem içe aktarılmıyor. Ne yapmalıyım?",
@@ -133,7 +135,7 @@ window.HOMEROS_LOCALES.tr = {
       },
       reportProblem: {
         q: "Bir sorunu nasıl bildiririm veya bir özellik talep ederim?",
-        a: "Ne olduğuna veya ne görmek istediğinize dair kısa bir açıklamayla bize e-posta gönderin. Ekran görüntüleri ve izlediğiniz adımlar her zaman işimize yarar."
+        a: "Platformunuzu (iOS veya Android), uygulama sürümünü, cihazınızı, işletim sistemi sürümünü ve sorunu tekrarlama adımlarını desteğe e-posta ile gönderin. Paylaşmadan önce ekran görüntülerinden özel belge içeriklerini kaldırın."
       }
     }
   },
@@ -141,7 +143,7 @@ window.HOMEROS_LOCALES.tr = {
     heroTitle: "Gizlilik Politikası",
     heroSubtitle: "HOMEROS'un bilgilerinizi nasıl ele aldığını ve sahip olduğunuz seçenekleri inceleyin.",
     effectiveDateLabel: "Yürürlük tarihi",
-    intro: "HOMEROS, cihazınız üzerinde çalışacak şekilde tasarlanmıştır. Bu sayfa HOMEROS'un hangi bilgileri işlediğini, bunların nasıl kullanıldığını ve sahip olduğunuz seçenekleri açıklar.",
+    intro: "Bu politika, iOS ve Android için yerel HOMEROS uygulamalarını kapsar. Belgeler ve seslendirme cihazınızda işlenir. Platforma özgü davranışlar aşağıda açıklanmıştır.",
     nav: {
       documents: "Belgeler",
       narration: "Yapay zeka seslendirmesi",
@@ -152,7 +154,7 @@ window.HOMEROS_LOCALES.tr = {
       deletion: "Veri silme",
       thirdParty: "Üçüncü taraf bileşenler",
       network: "Ağ ve model indirmeleri",
-      purchases: "Uygulama içi satın almalar",
+      access: "Ücretsiz iOS sürümü",
       rights: "Seçenekleriniz",
       contact: "İletişim"
     },
@@ -171,7 +173,7 @@ window.HOMEROS_LOCALES.tr = {
       },
       audioCache: {
         title: "Ses oluşturma ve önbellekleme",
-        body: "Oluşturulan seslendirme, her dinlediğinizde yeniden oluşturulmasını beklemek zorunda kalmamanız için yerel olarak önbelleğe alınır. Önbelleğe alınan ses, ilgili belge silindiğinde olduğu gibi artık gerekmediğinde otomatik olarak kaldırılır veya Ayarlar'dan kendiniz temizleyebilirsiniz."
+        body: "Oluşturulan seslendirme tekrar kullanım için cihazınızda önbelleğe alınır. Önbellek gerektiğinde kaldırılabilir ve yeniden oluşturulabilir. Önbellek yönetimi kontrolleri iOS ve Android arasında farklılık gösterir."
       },
       listeningHistory: {
         title: "Dinleme etkinliği",
@@ -183,11 +185,11 @@ window.HOMEROS_LOCALES.tr = {
       },
       notifications: {
         title: "Yerel bildirimler",
-        body: "Hatırlatıcıları veya günlük hedef bildirimlerini etkinleştirirseniz bunlar cihazınızda yerel olarak planlanır. HOMEROS bunun için bir push bildirim hizmeti kullanmaz."
+        body: "iOS’ta isteğe bağlı hatırlatıcılar, hedef ve oturum tamamlama bildirimleri izninizle yerel olarak planlanır. Android, oynatma kontrolleri için medya bildirimi kullanır; şu anda günlük hatırlatıcılar veya hedef bildirimleri sunmaz. HOMEROS bu özellikler için uzaktan push hizmeti kullanmaz."
       },
       deletion: {
         title: "Veri silme",
-        body: "Bir belgeyi, önbelleğe alınmış sesini ve geçmişini HOMEROS içinden istediğiniz zaman silebilirsiniz. Uygulamayı kaldırmak, cihazınızda yerel olarak saklanan tüm verilerini kaldırır."
+        body: "İçe aktarılan belgeleri uygulamada silebilirsiniz. Yerel uygulama verilerini kaldırmak için iOS’ta uygulamayı silin (uygulamayı boşaltmak verileri korur) veya Android’de uygulama depolama alanını temizleyin ya da uygulamayı kaldırın. Belge sağlayıcınızdaki orijinal dosyalar ve cihaz yedekleri ayrı yönetilir."
       },
       thirdParty: {
         title: "Üçüncü taraf bileşenler",
@@ -195,15 +197,19 @@ window.HOMEROS_LOCALES.tr = {
       },
       network: {
         title: "Ağ bağlantıları ve model indirmeleri",
-        body: "HOMEROS, konuşma oluşturmak için kullanılan yapay zeka ses modellerini indirmek üzere internete bağlanır. Bu indirme, her ses modeli için bir kez gerçekleşir. Belgeleriniz, çıkarılan metin ve oluşturulan ses bu bağlantı üzerinden gönderilmez; bağlantı yalnızca model dosyalarını almak için kullanılır."
+        body: "HOMEROS, ses modeli dosyalarını Hugging Face ve onun dağıtım altyapısından indirir. İndirme sağlayıcısı IP adresiniz gibi bağlantı bilgilerini alır. Belgeler, çıkarılan metin ve oluşturulan ses, seslendirme için yüklenmez. Model silindikten veya güncellendikten sonra yeniden indirme gerekebilir.",
+        iosMetadata: "iOS model indirmelerinde Hugging Face ve dağıtım sağlayıcıları IP adresinizi, istenen model veya ses dosyası yollarını ve olağan bağlantı üstbilgilerini alır. Hugging Face, yaklaşık ülke veya bölge bilgilerini de içeren hizmet günlüklerini ve indirme analizlerini açıklar. Belgeler, belge başlıkları, dinleme geçmişi ve üretilen ses bu indirme istekleriyle gönderilmez.",
+        retention: "Hugging Face; hizmet, güvenlik ve meşru menfaat amaçları için genel saklama ölçütleri yayımlar. İncelenen kaynaklarda anonim, herkese açık model indirme günlükleri için belirli bir saklama süresi belirtilmez. Anonim indirmelerin günlük kaydından muaf olduğu varsayılmaz. Sağlayıcının gizlilik politikasına ve indirme analizi belgelerine bakın.",
+        providerPrivacy: "Hugging Face gizlilik politikası",
+        providerAnalytics: "Hugging Face indirme analizleri"
       },
-      purchases: {
-        title: "Uygulama içi satın almalar",
-        body: "HOMEROS, geliştirilmesini desteklemek için isteğe bağlı, tek seferlik bir ödeme sunar. Bu ödemeyi yapıp yapmamanız fark etmeksizin tüm okuma ve seslendirme özellikleri kullanılabilir olmaya devam eder. Ödemeler Apple tarafından App Store üzerinden işlenir; HOMEROS ödeme kartı bilgilerinizi almaz veya saklamaz."
+      access: {
+        title: "Ücretsiz iOS sürümü",
+        body: "iOS sürümü uygulama içi satın alım veya abonelik sunmaz; ödeme bilgisi istemez veya işlemez."
       },
       rights: {
         title: "Seçenekleriniz",
-        body: "Belgeleriniz ve dinleme verileriniz cihazınızda saklandığından, bunları istediğiniz zaman uygulama içinden inceleyebilir, dışa aktarabilir veya silebilir, ya da HOMEROS'u kaldırarak tümünü kaldırabilirsiniz. Bilgileriniz hakkında sorularınız varsa bizimle iletişime geçin."
+        body: "Kitaplığınızı uygulamada inceleyebilir ve belgeleri silebilirsiniz. Yerel uygulama verilerini kaldırmak için yukarıdaki Veri silme bölümüne bakın. Desteğe e-posta gönderirseniz göndermeyi seçtiğiniz e-posta adresini, mesajı ve ekleri alırız; talebinizi çözmek için gerekli olmadıkça özel belgeler eklemeyin."
       },
       contact: {
         title: "İletişim",
@@ -213,12 +219,12 @@ window.HOMEROS_LOCALES.tr = {
   },
   terms: {
     heroTitle: "Kullanım Koşulları",
-    heroSubtitle: "HOMEROS'u kullanırken geçerli olan koşullar.",
+    heroSubtitle: "iOS ve Android için yerel HOMEROS uygulamalarında geçerli koşullar.",
     effectiveDateLabel: "Yürürlük tarihi",
     sections: {
       personalUse: {
-        title: "Kişisel kullanım",
-        body: "HOMEROS, kendi belgelerinizi okumanız ve dinlemeniz için kişisel, ticari olmayan kullanımınıza sunulur."
+        title: "HOMEROS’u kullanma",
+        body: "iOS için HOMEROS’u indirmek ve kullanmak ücretsizdir. Mevcut tüm özellikler ödeme veya gelir modeli kaynaklı belge sınırları olmadan kullanılabilir. Yalnızca kullanmaya hakkınız olan belgeleri içe aktarın."
       },
       yourDocuments: {
         title: "Belgeleriniz",
@@ -236,9 +242,9 @@ window.HOMEROS_LOCALES.tr = {
         title: "Uygulamanın kullanılabilirliği",
         body: "HOMEROS olduğu gibi sunulur. Özellikler zaman içinde değiştirilebilir, geliştirilebilir veya kaldırılabilir; kesintisiz kullanılabilirlik garanti edilmez."
       },
-      purchases: {
-        title: "Satın almalar",
-        body: "İsteğe bağlı uygulama içi ödemeler Apple tarafından App Store üzerinden işlenir ve Apple'ın kendi koşullarına ve iade politikalarına tabidir. HOMEROS şu anda abonelik sunmamaktadır."
+      access: {
+        title: "Ücretsiz iOS sürümü",
+        body: "iOS sürümünde uygulama içi satın alım, abonelik veya reklam yoktur. Hesap veya oturum açma gerekmez."
       },
       contact: {
         title: "İletişim",
@@ -246,9 +252,45 @@ window.HOMEROS_LOCALES.tr = {
       }
     }
   },
+  release: {
+    title: "Sürüm notları",
+    subtitle: "iOS ve Android için ayrı olarak listelenen yayınlanmış uygulama sürümleri ve değişiklikleri.",
+    platformStatus: "Platform durumu",
+    history: "Sürüm geçmişi",
+    empty: "Henüz herkese açık bir sürüm duyurulmadı.",
+    version: "Sürüm",
+    platforms: {
+      ios: "iOS",
+      android: "Android"
+    },
+    statuses: {
+      "coming-soon": "Yakında",
+      "beta-testing": "Beta testinde",
+      available: "Kullanılabilir"
+    },
+    download: {
+      ios: "App Store’dan indirin",
+      android: "Google Play’den indirin"
+    }
+  },
   notFound: {
     heading: "Sayfa bulunamadı",
     body: "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
     backHome: "HOMEROS'a dön"
+  },
+  compliance: {
+    "title": "Üçüncü Taraf Lisansları",
+    "intro": "HOMEROS, FluidAudio SDK’sı aracılığıyla Supertone’un FluidInference tarafından Core ML’ye dönüştürülen Supertonic 3 modelini kullanır. Eksik model ve yerleşik ses profili dosyaları Hugging Face’ten indirilir. Konuşma üretimi cihazınızda gerçekleşir. Model lisansı, SDK lisansından ayrıdır.",
+    "offlineNotices": "iOS’ta lisansların tam metnini çevrimdışı okumak için Ayarlar → Kullanım Koşulları → Üçüncü Taraf Bildirimleri yolunu izleyin.",
+    "termsTitle": "Yapay zekâ modeli lisansı ve kullanım kısıtlamaları",
+    "termsBody": "Supertonic 3 ve Core ML türevlerinin HOMEROS’ta kullanımı, 18 Ağustos 2022 tarihli BigScience Open RAIL-M Lisansı’nın tamamına, 5. paragrafa ve Ek A’daki tüm kısıtlamalara tabidir. Bu kısıtlamalara uymalı ve üretilen konuşmayı sunarken veya paylaşırken makine tarafından üretildiğini açıkça ve anlaşılır biçimde belirtmelisiniz. Yalnızca kullanmaya hakkınız olan belgeleri içe aktarın. Aşağıdaki özgün İngilizce lisans, açıklayıcı çevirilere göre önceliklidir.",
+    "link": "Lisans ve bildirimlerin tamamını okuyun",
+    "original": "Özgün lisans metni (İngilizce)",
+    "notices": "Modeller ve kütüphaneler",
+    "rust": "Rust bağımlılığı bildirimleri",
+    "scope": "Özgün lisans metinleri ve telif hakkı bildirimleri aşağıda kendi dillerinde sunulur. Rust sürümleri, text-processing-rs’nin yayımlanan kaynak kilit dosyasına dayanır. Üst projelerin desteği ima edilmez.",
+    "provider": "iOS’ta konuşma üretimi, FluidAudio 0.18.8 aracılığıyla Supertone’un FluidInference tarafından Core ML’ye dönüştürülen Supertonic 3 modelini kullanır. Modeller ve yerleşik profiller doğrudan Hugging Face’teki FluidInference/supertonic-3-coreml deposundan ve dağıtım altyapısından indirilir. Lisans bilgileri aşağıda bağlantılıdır. Bu konuşma üretimi için uzaktan yapay zekâ çıkarım API’si kullanılmaz.",
+    "privacyTitle": "Yapay zekâ modeli atıfları ve lisansları",
+    "providerPrivacy": "İndirme sağlayıcısının gizlilik politikası"
   }
 };

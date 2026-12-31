@@ -27,9 +27,10 @@
         <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
         <span class="logo-text">HOMEROS</span>
       </a>
-      <nav aria-label="Primary">
+      <nav aria-label="Primary" data-i18n-attr="aria-label:common.primaryNav">
         <ul class="nav-links" id="nav-links">
           <li><a href="index.html#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="releases.html" data-i18n="release.title">Release notes</a></li>
           <li><a href="support.html" data-i18n="nav.support">Support</a></li>
         </ul>
       </nav>
@@ -39,13 +40,13 @@
           <option value="de">DE</option>
           <option value="tr">TR</option>
         </select>
-        <button class="icon-btn" id="theme-toggle" type="button">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg aria-hidden="true" focusable="false" class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
         </button>
-        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n-attr="aria-label:common.menuOpen">
-          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-i18n-attr="aria-label:common.menuOpen">
+          <svg aria-hidden="true" focusable="false" class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </div>
     </div>
@@ -59,21 +60,21 @@
       </section>
 
       <section>
-        <span class="effective-date"><strong data-i18n="privacy.effectiveDateLabel">Effective date</strong>: <span id="privacy-date">2026-12-25</span></span>
-        <p data-i18n="privacy.intro" style="max-width:40rem;">HOMEROS is designed to work on your device. This page explains what information HOMEROS handles, how it is used, and the choices you have.</p>
+        <span class="effective-date"><strong data-i18n="privacy.effectiveDateLabel">Effective date</strong>: <span id="privacy-date">2026-12-26</span></span>
+        <p data-i18n="privacy.intro" style="max-width:40rem;">This policy covers the native HOMEROS apps for iOS and Android. Documents and narration are processed on your device. Platform-specific behavior is described below.</p>
 
         <div class="legal-layout">
-          <nav class="legal-nav" aria-label="Privacy policy sections">
+          <nav class="legal-nav" aria-label="Privacy policy sections" data-i18n-attr="aria-label:common.privacyNav">
             <a href="#documents" data-i18n="privacy.nav.documents">Documents</a>
             <a href="#narration" data-i18n="privacy.nav.narration">AI narration</a>
-            <a href="#audio-cache" data-i18n="privacy.nav.audioCache">Audio & caching</a>
+            <a href="#audio-cache" data-i18n="privacy.nav.audioCache">Audio &amp; caching</a>
             <a href="#listening-history" data-i18n="privacy.nav.listeningHistory">Listening activity</a>
             <a href="#preferences" data-i18n="privacy.nav.preferences">Preferences</a>
             <a href="#notifications" data-i18n="privacy.nav.notifications">Notifications</a>
             <a href="#deletion" data-i18n="privacy.nav.deletion">Data deletion</a>
             <a href="#third-party" data-i18n="privacy.nav.thirdParty">Third-party components</a>
-            <a href="#network" data-i18n="privacy.nav.network">Network & model downloads</a>
-            <a href="#purchases" data-i18n="privacy.nav.purchases">In-app purchases</a>
+            <a href="#network" data-i18n="privacy.nav.network">Network &amp; model downloads</a>
+            <a href="#free-release" data-i18n="privacy.nav.access">Free iOS release</a>
             <a href="#rights" data-i18n="privacy.nav.rights">Your choices</a>
             <a href="#contact" data-i18n="privacy.nav.contact">Contact</a>
           </nav>
@@ -93,7 +94,7 @@
 
             <section id="audio-cache">
               <h2 data-i18n="privacy.sections.audioCache.title">Audio generation and caching</h2>
-              <p data-i18n="privacy.sections.audioCache.body">Generated narration is cached locally so you do not need to wait for it to be created again each time you listen. Cached audio is removed automatically when no longer needed, such as when you delete the related document, or you can clear it yourself in Settings.</p>
+              <p data-i18n="privacy.sections.audioCache.body">Generated narration is cached on your device for reuse. The cache can be evicted and regenerated as needed. Cache management controls differ between iOS and Android.</p>
             </section>
 
             <section id="listening-history">
@@ -108,12 +109,12 @@
 
             <section id="notifications">
               <h2 data-i18n="privacy.sections.notifications.title">Local notifications</h2>
-              <p data-i18n="privacy.sections.notifications.body">If you choose to enable reminders or daily goal notifications, they are scheduled locally on your device. HOMEROS does not use a push notification service for this.</p>
+              <p data-i18n="privacy.sections.notifications.body">On iOS, optional reminders and goal or session completion notifications are scheduled locally, with your permission. Android uses a media notification for playback controls; it does not currently offer daily reminders or goal notifications. HOMEROS does not use a remote push service for these features.</p>
             </section>
 
             <section id="deletion">
               <h2 data-i18n="privacy.sections.deletion.title">Data deletion</h2>
-              <p data-i18n="privacy.sections.deletion.body">You can delete a document, its cached audio and its history at any time from within HOMEROS. Uninstalling the app removes all of its locally stored data from your device.</p>
+              <p data-i18n="privacy.sections.deletion.body">You can delete imported documents in the app. To remove the app’s local data, delete the app on iOS (offloading keeps app data), or clear app storage or uninstall on Android. Original files held by your document provider and any device backups are managed separately.</p>
             </section>
 
             <section id="third-party">
@@ -121,25 +122,35 @@
               <p data-i18n="privacy.sections.thirdParty.body">HOMEROS uses on-device software components to perform tasks such as reading PDF files and generating narration. These components process information locally on your device as part of these features.</p>
             </section>
 
-            <section id="network">
-              <h2 data-i18n="privacy.sections.network.title">Network connections and model downloads</h2>
-              <p data-i18n="privacy.sections.network.body">HOMEROS connects to the internet to download the AI narration models used to generate speech. This download happens once per voice model. Your documents, extracted text and generated audio are not sent over this connection; it is used only to retrieve the model files.</p>
+            <section id="ai-model-attribution">
+              <h2 data-i18n="compliance.privacyTitle">AI model attribution and licenses</h2>
+              <p data-i18n="compliance.provider">On iOS, narration uses Supertonic 3 by Supertone, converted to Core ML by FluidInference, through FluidAudio 0.18.8. Models and built-in profiles are downloaded directly from Hugging Face’s FluidInference/supertonic-3-coreml repository and delivery infrastructure. License information is linked below. No remote AI inference API is used for this narration.</p>
+              <p><a href="https://huggingface.co/privacy" data-i18n="compliance.providerPrivacy">Download provider privacy policy</a></p>
+              <p><a href="third-party-licenses.html" data-i18n="compliance.link">Read the full licenses and notices</a></p>
             </section>
 
-            <section id="purchases">
-              <h2 data-i18n="privacy.sections.purchases.title">In-app purchases</h2>
-              <p data-i18n="privacy.sections.purchases.body">HOMEROS offers an optional, one-time payment to support its development. All reading and narration features remain available whether or not you choose to make this payment. Payments are processed by Apple through the App Store; HOMEROS does not receive or store your payment card details.</p>
+            <section id="network">
+              <h2 data-i18n="privacy.sections.network.title">Network connections and model downloads</h2>
+              <p data-i18n="privacy.sections.network.body">HOMEROS downloads voice model files from Hugging Face and its delivery infrastructure. The download provider receives connection information such as your IP address. Documents, extracted text and generated audio are not uploaded for narration. Downloads may be needed again after model deletion or updates.</p>
+              <p data-i18n="privacy.sections.network.iosMetadata">For iOS model downloads, Hugging Face and its delivery providers receive your IP address, requested model or voice-file paths and ordinary connection headers. Hugging Face documents service logs and download analytics, including approximate country or region information. Documents, document titles, listening history and generated audio are not sent in these download requests.</p>
+              <p data-i18n="privacy.sections.network.retention">Hugging Face publishes general retention criteria for service, security and legitimate-interest purposes, without a specific retention period for anonymous public model-download logs in the sources reviewed. Anonymous downloads are not treated here as exempt from logging. See the provider privacy policy and download-analytics documentation.</p>
+              <p><a href="https://huggingface.co/privacy" data-i18n="privacy.sections.network.providerPrivacy">Hugging Face privacy policy</a> · <a href="https://huggingface.co/docs/hub/publisher-analytics" data-i18n="privacy.sections.network.providerAnalytics">Hugging Face download analytics</a></p>
+            </section>
+
+            <section id="free-release">
+              <h2 data-i18n="privacy.sections.access.title">Free iOS release</h2>
+              <p data-i18n="privacy.sections.access.body">The iOS release offers no in-app purchases or subscriptions and does not request or process payment information.</p>
             </section>
 
             <section id="rights">
               <h2 data-i18n="privacy.sections.rights.title">Your choices</h2>
-              <p data-i18n="privacy.sections.rights.body">Because your documents and listening data are stored on your device, you can review, export or delete them at any time from within the app, or remove all of it by uninstalling HOMEROS. If you have questions about your information, contact us below.</p>
+              <p data-i18n="privacy.sections.rights.body">You can review your library and delete documents in the app. For removal of local app data, see Data deletion above. If you email support, we receive the email address, message and attachments you choose to send; do not include private documents unless necessary to resolve your request.</p>
             </section>
 
             <section id="contact">
               <h2 data-i18n="privacy.sections.contact.title">Contact</h2>
               <p data-i18n="privacy.sections.contact.body">If you have questions about this privacy information, you can reach out to our support team:</p>
-              <a href="#" class="contact-email" data-email-link data-email-text>support@example.com</a>
+              <a href="mailto:ozgenmehmett@gmail.com" class="contact-email" data-email-link data-email-text>ozgenmehmett@gmail.com</a>
             </section>
           </div>
         </div>
@@ -154,8 +165,10 @@
         <span class="logo-text">HOMEROS</span>
       </a>
       <ul class="footer-links">
+        <li><a href="third-party-licenses.html" data-i18n="compliance.title">Third-party licenses</a></li>
         <li><a href="privacy.html" aria-current="page" data-i18n="footer.privacy">Privacy</a></li>
         <li><a href="support.html" data-i18n="footer.support">Support</a></li>
+        <li><a href="releases.html" data-i18n="release.title">Release notes</a></li>
         <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
       </ul>
       <div class="footer-meta">
@@ -174,6 +187,7 @@
   <script src="locales/tr.js"></script>
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
+  <script src="js/releases.js"></script>
   <script src="js/app.js"></script>
   <script>
     document.getElementById("privacy-date").textContent = window.HOMEROS_CONFIG.privacyEffectiveDate;

@@ -1,22 +1,20 @@
 // Central configuration for the HOMEROS website.
-// Update these values as the product moves toward release.
 window.HOMEROS_CONFIG = {
-  // Contact address shown on the Support page and used in config-driven mailto links.
   supportEmail: "ozgenmehmett@gmail.com",
 
-  // Set to the real App Store URL once HOMEROS is published, e.g.
-  // "https://apps.apple.com/app/idXXXXXXXXXX". Leave null to show "Coming soon".
-  appStoreUrl: null,
+  // Status: "coming-soon", "beta-testing", or "available".
+  // Set "available" only after the owner confirms publication in that store.
+  // Versions are SemVer strings; null means no public version is confirmed.
+  platforms: {
+    ios: { status: "coming-soon", version: null, storeUrl: null },
+    android: { status: "coming-soon", version: null, storeUrl: null }
+  },
 
-  // Android release status. "development" shows a "coming soon" style message
-  // without implying a confirmed release date.
-  androidStatus: "development",
+  // Published releases only, newest first. See docs/RELEASING.md for the schema.
+  releases: [],
 
-  // Supported languages, in the order they appear in the language selector.
   languages: ["en", "de", "tr"],
   defaultLanguage: "en",
-
-  // Update when the privacy policy or terms of use are revised.
-  privacyEffectiveDate: "2026-12-25",
-  termsEffectiveDate: "2026-12-25"
+  privacyEffectiveDate: "2026-12-26",
+  termsEffectiveDate: "2026-12-26"
 };

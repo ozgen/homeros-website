@@ -1,0 +1,504 @@
+[
+  {
+    "id": "rust-adler2",
+    "name": "adler2",
+    "version": "2.0.1",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright (C) Jonas Schievink <jonasschievink@gmail.com>\n   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nThe above copyright notice and this permission notice",
+    "license": "0BSD OR MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/adler2/2.0.1",
+    "resources": [
+      "Rust-adler2-2.0.1-LICENSE-0BSD",
+      "Rust-adler2-2.0.1-LICENSE-APACHE",
+      "Rust-adler2-2.0.1-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-anyhow",
+    "name": "anyhow",
+    "version": "1.0.103",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/anyhow/1.0.103",
+    "resources": [
+      "Rust-anyhow-1.0.103-LICENSE-APACHE",
+      "Rust-anyhow-1.0.103-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-autocfg",
+    "name": "autocfg",
+    "version": "1.5.1",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2018 Josh Stone\nThe above copyright notice and this permission notice",
+    "license": "Apache-2.0 OR MIT",
+    "projectURL": "https://crates.io/crates/autocfg/1.5.1",
+    "resources": [
+      "Rust-autocfg-1.5.1-LICENSE-APACHE",
+      "Rust-autocfg-1.5.1-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-bimap",
+    "name": "bimap",
+    "version": "0.6.3",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nThe above copyright notice and this permission notice",
+    "license": "Apache-2.0/MIT",
+    "projectURL": "https://crates.io/crates/bimap/0.6.3",
+    "resources": [
+      "Rust-bimap-0.6.3-LICENSE_APACHE",
+      "Rust-bimap-0.6.3-LICENSE_MIT"
+    ]
+  },
+  {
+    "id": "rust-bitflags",
+    "name": "bitflags",
+    "version": "2.13.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2014 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/bitflags/2.13.0",
+    "resources": [
+      "Rust-bitflags-2.13.0-LICENSE-APACHE",
+      "Rust-bitflags-2.13.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-cfg-if",
+    "name": "cfg-if",
+    "version": "1.0.4",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2014 Alex Crichton\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/cfg-if/1.0.4",
+    "resources": [
+      "Rust-cfg-if-1.0.4-LICENSE-APACHE",
+      "Rust-cfg-if-1.0.4-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-crc32fast",
+    "name": "crc32fast",
+    "version": "1.5.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n      copyright notice that is included in or attached to the work\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      copyright license to reproduce, prepare Derivative Works of,\n          that You distribute, all copyright, patent, trademark, and\n      You may add Your own copyright statement to Your modifications and\n      same \"printed page\" as the copyright notice for easier\n   Copyright {yyyy} {name of copyright owner}\nCopyright (c) 2018 Sam Rijs, Alex Crichton and contributors\nThe above copyright notice and this permission notice shall be included in all",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/crc32fast/1.5.0",
+    "resources": [
+      "Rust-crc32fast-1.5.0-LICENSE-APACHE",
+      "Rust-crc32fast-1.5.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-either",
+    "name": "either",
+    "version": "1.16.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2015\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/either/1.16.0",
+    "resources": [
+      "Rust-either-1.16.0-LICENSE-APACHE",
+      "Rust-either-1.16.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-flate2",
+    "name": "flate2",
+    "version": "1.1.9",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2014-2026 Alex Crichton\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/flate2/1.1.9",
+    "resources": [
+      "Rust-flate2-1.1.9-LICENSE-APACHE",
+      "Rust-flate2-1.1.9-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-generic-array",
+    "name": "generic-array",
+    "version": "1.4.3",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright (c) 2015 Bartłomiej Kamiński\nThe above copyright notice and this permission notice shall be included in all",
+    "license": "MIT",
+    "projectURL": "https://crates.io/crates/generic-array/1.4.3",
+    "resources": [
+      "Rust-generic-array-1.4.3-LICENSE"
+    ]
+  },
+  {
+    "id": "rust-getrandom",
+    "name": "getrandom",
+    "version": "0.4.3",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2018-2026 The rust-random Project Developers\nCopyright (c) 2014 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/getrandom/0.4.3",
+    "resources": [
+      "Rust-getrandom-0.4.3-LICENSE-APACHE",
+      "Rust-getrandom-0.4.3-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-itertools",
+    "name": "itertools",
+    "version": "0.14.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2015\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/itertools/0.14.0",
+    "resources": [
+      "Rust-itertools-0.14.0-LICENSE-APACHE",
+      "Rust-itertools-0.14.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-lazy_static",
+    "name": "lazy_static",
+    "version": "1.5.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2010 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/lazy_static/1.5.0",
+    "resources": [
+      "Rust-lazy_static-1.5.0-LICENSE-APACHE",
+      "Rust-lazy_static-1.5.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-libc",
+    "name": "libc",
+    "version": "0.2.186",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nCopyright (c) The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/libc/0.2.186",
+    "resources": [
+      "Rust-libc-0.2.186-LICENSE-APACHE",
+      "Rust-libc-0.2.186-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-memchr",
+    "name": "memchr",
+    "version": "2.8.3",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright (c) 2015 Andrew Gallant\nThe above copyright notice and this permission notice shall be included in\nIn jurisdictions that recognize copyright laws, the author or authors\nof this software dedicate any and all copyright interest in the\nsoftware under copyright law.",
+    "license": "Unlicense OR MIT",
+    "projectURL": "https://crates.io/crates/memchr/2.8.3",
+    "resources": [
+      "Rust-memchr-2.8.3-COPYING",
+      "Rust-memchr-2.8.3-LICENSE-MIT",
+      "Rust-memchr-2.8.3-UNLICENSE"
+    ]
+  },
+  {
+    "id": "rust-minimal-lexical",
+    "name": "minimal-lexical",
+    "version": "0.2.1",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nThe above copyright notice and this permission notice\nCopyright (c) 2009 The Go Authors. All rights reserved.\ncopyright notice, this list of conditions and the following disclaimer",
+    "license": "MIT/Apache-2.0",
+    "projectURL": "https://crates.io/crates/minimal-lexical/0.2.1",
+    "resources": [
+      "Rust-minimal-lexical-0.2.1-LICENSE-APACHE",
+      "Rust-minimal-lexical-0.2.1-LICENSE-MIT",
+      "Rust-minimal-lexical-0.2.1-LICENSE.txt"
+    ]
+  },
+  {
+    "id": "rust-miniz_oxide",
+    "name": "miniz_oxide",
+    "version": "0.8.9",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright 2013-2014 RAD Game Tools and Valve Software\nCopyright 2010-2014 Rich Geldreich and Tenacious Software LLC\nCopyright (c) 2017 Frommi\nCopyright (c) 2017-2024 oyvindln\nThe above copyright notice and this permission notice shall be included in all\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n      copyright notice that is included in or attached to the work\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      copyright license to reproduce, prepare Derivative Works of,\n          that You distribute, all copyright, patent, trademark, and\n      You may add Your own copyright statement to Your modifications and\nCopyright (c) 2020 Frommi",
+    "license": "MIT OR Zlib OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/miniz_oxide/0.8.9",
+    "resources": [
+      "Rust-miniz_oxide-0.8.9-LICENSE",
+      "Rust-miniz_oxide-0.8.9-LICENSE-APACHE.txt",
+      "Rust-miniz_oxide-0.8.9-LICENSE-MIT.txt",
+      "Rust-miniz_oxide-0.8.9-LICENSE-ZLIB.txt"
+    ]
+  },
+  {
+    "id": "rust-nom",
+    "name": "nom",
+    "version": "7.1.3",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright (c) 2014-2019 Geoffroy Couprie\nThe above copyright notice and this permission notice shall be",
+    "license": "MIT",
+    "projectURL": "https://crates.io/crates/nom/7.1.3",
+    "resources": [
+      "Rust-nom-7.1.3-LICENSE"
+    ]
+  },
+  {
+    "id": "rust-num-traits",
+    "name": "num-traits",
+    "version": "0.2.19",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nCopyright (c) 2014 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/num-traits/0.2.19",
+    "resources": [
+      "Rust-num-traits-0.2.19-LICENSE-APACHE",
+      "Rust-num-traits-0.2.19-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-ordered-float",
+    "name": "ordered-float",
+    "version": "5.3.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright (c) 2015 Jonathan Reem\nThe above copyright notice and this permission notice",
+    "license": "MIT",
+    "projectURL": "https://crates.io/crates/ordered-float/5.3.0",
+    "resources": [
+      "Rust-ordered-float-5.3.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-ppv-lite86",
+    "name": "ppv-lite86",
+    "version": "0.2.21",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright 2019 The CryptoCorrosion Contributors\nCopyright (c) 2019 The CryptoCorrosion Contributors\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/ppv-lite86/0.2.21",
+    "resources": [
+      "Rust-ppv-lite86-0.2.21-LICENSE-APACHE",
+      "Rust-ppv-lite86-0.2.21-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-proc-macro2",
+    "name": "proc-macro2",
+    "version": "1.0.106",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/proc-macro2/1.0.106",
+    "resources": [
+      "Rust-proc-macro2-1.0.106-LICENSE-APACHE",
+      "Rust-proc-macro2-1.0.106-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-quote",
+    "name": "quote",
+    "version": "1.0.46",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/quote/1.0.46",
+    "resources": [
+      "Rust-quote-1.0.46-LICENSE-APACHE",
+      "Rust-quote-1.0.46-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-rand",
+    "name": "rand",
+    "version": "0.9.4",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyrights in the Rand project are retained by their contributors. No\ncopyright assignment is required to contribute to the Rand project.\n   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nCopyright 2018 Developers of the Rand project\nCopyright (c) 2014 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/rand/0.9.4",
+    "resources": [
+      "Rust-rand-0.9.4-COPYRIGHT",
+      "Rust-rand-0.9.4-LICENSE-APACHE",
+      "Rust-rand-0.9.4-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-rand_chacha",
+    "name": "rand_chacha",
+    "version": "0.9.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyrights in the Rand project are retained by their contributors. No\ncopyright assignment is required to contribute to the Rand project.\n   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nCopyright 2018 Developers of the Rand project\nCopyright (c) 2014 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/rand_chacha/0.9.0",
+    "resources": [
+      "Rust-rand_chacha-0.9.0-COPYRIGHT",
+      "Rust-rand_chacha-0.9.0-LICENSE-APACHE",
+      "Rust-rand_chacha-0.9.0-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-rand_core",
+    "name": "rand_core",
+    "version": "0.9.5",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyrights in the Rand project are retained by their contributors. No\ncopyright assignment is required to contribute to the Rand project.\n   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright 2018 Developers of the Rand project\nCopyright (c) 2014 The Rust Project Developers\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/rand_core/0.9.5",
+    "resources": [
+      "Rust-rand_core-0.9.5-COPYRIGHT",
+      "Rust-rand_core-0.9.5-LICENSE-APACHE",
+      "Rust-rand_core-0.9.5-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-rustfst",
+    "name": "rustfst",
+    "version": "1.3.1",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright [yyyy] [name of copyright owner]\nThe above copyright notice and this permission notice",
+    "license": "MIT/Apache-2.0",
+    "projectURL": "https://crates.io/crates/rustfst/1.3.1",
+    "resources": [
+      "Rust-rustfst-1.3.1-LICENSE",
+      "Rust-rustfst-1.3.1-LICENSE-APACHE",
+      "Rust-rustfst-1.3.1-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-rustversion",
+    "name": "rustversion",
+    "version": "1.0.23",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/rustversion/1.0.23",
+    "resources": [
+      "Rust-rustversion-1.0.23-LICENSE-APACHE",
+      "Rust-rustversion-1.0.23-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-serde",
+    "name": "serde",
+    "version": "1.0.228",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/serde/1.0.228",
+    "resources": [
+      "Rust-serde-1.0.228-LICENSE-APACHE",
+      "Rust-serde-1.0.228-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-serde_core",
+    "name": "serde_core",
+    "version": "1.0.228",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/serde_core/1.0.228",
+    "resources": [
+      "Rust-serde_core-1.0.228-LICENSE-APACHE",
+      "Rust-serde_core-1.0.228-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-serde_derive",
+    "name": "serde_derive",
+    "version": "1.0.228",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/serde_derive/1.0.228",
+    "resources": [
+      "Rust-serde_derive-1.0.228-LICENSE-APACHE",
+      "Rust-serde_derive-1.0.228-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-simd-adler32",
+    "name": "simd-adler32",
+    "version": "0.3.9",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "Copyright (c) [2021] [Marvin Countryman]\nThe above copyright notice and this permission notice shall be included in all",
+    "license": "MIT",
+    "projectURL": "https://crates.io/crates/simd-adler32/0.3.9",
+    "resources": [
+      "Rust-simd-adler32-0.3.9-LICENSE.txt"
+    ]
+  },
+  {
+    "id": "rust-superslice",
+    "name": "superslice",
+    "version": "1.0.0",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n      copyright notice that is included in or attached to the work\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      copyright license to reproduce, prepare Derivative Works of,\n          that You distribute, all copyright, patent, trademark, and\n      You may add Your own copyright statement to Your modifications and\n      same \"printed page\" as the copyright notice for easier\n   Copyright [yyyy] [name of copyright owner]",
+    "license": "Apache-2.0",
+    "projectURL": "https://crates.io/crates/superslice/1.0.0",
+    "resources": [
+      "Rust-superslice-1.0.0-LICENCE"
+    ]
+  },
+  {
+    "id": "rust-syn",
+    "name": "syn",
+    "version": "2.0.118",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/syn/2.0.118",
+    "resources": [
+      "Rust-syn-2.0.118-LICENSE-APACHE",
+      "Rust-syn-2.0.118-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-typenum",
+    "name": "typenum",
+    "version": "1.20.1",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\n   same \"printed page\" as the copyright notice for easier\nCopyright 2014 Paho Lurie-Gregg\nCopyright (c) 2014 Paho Lurie-Gregg\nThe above copyright notice and this permission notice shall be included in all",
+    "license": "MIT OR Apache-2.0",
+    "projectURL": "https://crates.io/crates/typenum/1.20.1",
+    "resources": [
+      "Rust-typenum-1.20.1-LICENSE",
+      "Rust-typenum-1.20.1-LICENSE-APACHE",
+      "Rust-typenum-1.20.1-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-unicode-ident",
+    "name": "unicode-ident",
+    "version": "1.0.24",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n   copyright notice that is included in or attached to the work\n   submitted to Licensor for inclusion in the Work by the copyright owner\n   the copyright owner. For the purposes of this definition, \"submitted\"\n   designated in writing by the copyright owner as \"Not a Contribution.\"\n2. Grant of Copyright License. Subject to the terms and conditions of\n   copyright license to reproduce, prepare Derivative Works of,\n       that You distribute, all copyright, patent, trademark, and\n   You may add Your own copyright statement to Your modifications and\nThe above copyright notice and this permission notice\nCopyright © 1991-2023 Unicode, Inc.\nthis copyright and permission notice appear with all copies of the Data\nFiles or Software, or (b) this copyright and permission notice appear in\nExcept as contained in this notice, the name of a copyright holder shall\nauthorization of the copyright holder.",
+    "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+    "projectURL": "https://crates.io/crates/unicode-ident/1.0.24",
+    "resources": [
+      "Rust-unicode-ident-1.0.24-LICENSE-APACHE",
+      "Rust-unicode-ident-1.0.24-LICENSE-MIT",
+      "Rust-unicode-ident-1.0.24-LICENSE-UNICODE"
+    ]
+  },
+  {
+    "id": "rust-zerocopy",
+    "name": "zerocopy",
+    "version": "0.8.53",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n      copyright notice that is included in or attached to the work\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      copyright license to reproduce, prepare Derivative Works of,\n          that You distribute, all copyright, patent, trademark, and\n      You may add Your own copyright statement to Your modifications and\n      same \"printed page\" as the copyright notice for easier\n   Copyright 2023 The Fuchsia Authors\nCopyright 2019 The Fuchsia Authors.\ncopyright notice, this list of conditions and the following disclaimer\nCopyright 2023 The Fuchsia Authors\nThe above copyright notice and this permission notice",
+    "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+    "projectURL": "https://crates.io/crates/zerocopy/0.8.53",
+    "resources": [
+      "Rust-zerocopy-0.8.53-LICENSE-APACHE",
+      "Rust-zerocopy-0.8.53-LICENSE-BSD",
+      "Rust-zerocopy-0.8.53-LICENSE-MIT"
+    ]
+  },
+  {
+    "id": "rust-zerocopy-derive",
+    "name": "zerocopy-derive",
+    "version": "0.8.53",
+    "description": "Rust dependency of NemoTextProcessing. Version follows the published source lockfile; the prebuilt binary has no complete SBOM.",
+    "copyright": "      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n      copyright notice that is included in or attached to the work\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      copyright license to reproduce, prepare Derivative Works of,\n          that You distribute, all copyright, patent, trademark, and\n      You may add Your own copyright statement to Your modifications and\n      same \"printed page\" as the copyright notice for easier\n   Copyright 2023 The Fuchsia Authors\nCopyright 2019 The Fuchsia Authors.\ncopyright notice, this list of conditions and the following disclaimer\nCopyright 2023 The Fuchsia Authors\nThe above copyright notice and this permission notice",
+    "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+    "projectURL": "https://crates.io/crates/zerocopy-derive/0.8.53",
+    "resources": [
+      "Rust-zerocopy-derive-0.8.53-LICENSE-APACHE",
+      "Rust-zerocopy-derive-0.8.53-LICENSE-BSD",
+      "Rust-zerocopy-derive-0.8.53-LICENSE-MIT"
+    ]
+  }
+]

@@ -87,7 +87,11 @@
     }
 
     var titleKey = document.documentElement.getAttribute("data-i18n-title");
-    if (titleKey) document.title = t(titleKey, lang);
+    if (titleKey) {
+      document.title = t(titleKey, lang);
+      var ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", document.title);
+    }
 
     var descKey = document.documentElement.getAttribute("data-i18n-description");
     if (descKey) {

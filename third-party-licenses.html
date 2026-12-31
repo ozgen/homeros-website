@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en" data-i18n-title="compliance.title" data-i18n-description="compliance.intro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Third-party licenses — HOMEROS</title>
+  <meta name="description" content="Original licenses and notices for HOMEROS AI models and software components.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="./third-party-licenses.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Third-party licenses — HOMEROS">
+  <meta property="og:description" content="Original licenses and notices for HOMEROS AI models and software components.">
+  <meta property="og:image" content="assets/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
+        <span class="logo-text">HOMEROS</span>
+      </a>
+      <nav aria-label="Primary" data-i18n-attr="aria-label:common.primaryNav">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="releases.html" data-i18n="release.title">Release notes</a></li>
+          <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-attr="aria-label:common.languageLabel">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="tr">TR</option>
+        </select>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg aria-hidden="true" focusable="false" class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-i18n-attr="aria-label:common.menuOpen">
+          <svg aria-hidden="true" focusable="false" class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content"><div class="container">
+    <section class="page-banner"><h1 data-i18n="compliance.title">Third-party licenses</h1>
+      <p data-i18n="compliance.intro">HOMEROS uses Supertonic 3 by Supertone, converted to Core ML by FluidInference, through the FluidAudio SDK. Model files and built-in voice profiles download from Hugging Face when missing. Speech generation takes place on your device. The model license is separate from the SDK license.</p></section>
+    <section class="legal-content"><h2 data-i18n="compliance.notices">Models and libraries</h2>
+      <p data-i18n="compliance.scope">Original license texts and copyright notices are provided below in their original language. Supporting Rust versions follow the published text-processing-rs source lockfile. No endorsement by the upstream projects is implied.</p>
+<section><h3>Supertonic 3 / Core ML conversion / built-in profiles</h3><p>3; provider audit revision 2b5b939 · BigScience Open RAIL-M (2022-08-18)</p><p><a href="https://huggingface.co/FluidInference/supertonic-3-coreml">https://huggingface.co/FluidInference/supertonic-3-coreml</a></p><ul><li><a href="licenses/Supertonic3-LICENSE.txt">Supertonic3-LICENSE.txt</a></li><li><a href="licenses/Supertonic3-CoreML-README.txt">Supertonic3-CoreML-README.txt</a></li><li><a href="licenses/Supertonic3-README.txt">Supertonic3-README.txt</a></li></ul></section>
+<section><h3>FluidAudio</h3><p>0.18.8 / 7e73ea3 · Apache-2.0</p><p><a href="https://github.com/FluidInference/FluidAudio/tree/7e73ea3099706a21cf06e478c4440d1e9cdd0830">https://github.com/FluidInference/FluidAudio/tree/7e73ea3099706a21cf06e478c4440d1e9cdd0830</a></p><ul><li><a href="licenses/FluidAudio-LICENSE.txt">FluidAudio-LICENSE.txt</a></li><li><a href="licenses/Supertonic-Code-LICENSE.txt">Supertonic-Code-LICENSE.txt</a></li><li><a href="licenses/VBx-LICENSE.txt">VBx-LICENSE.txt</a></li><li><a href="licenses/JapaneseG2P-LICENSE.txt">JapaneseG2P-LICENSE.txt</a></li><li><a href="licenses/SpanishFrenchG2P-LICENSE.txt">SpanishFrenchG2P-LICENSE.txt</a></li></ul></section>
+<section><h3>fastcluster</h3><p>FluidAudio vendored source 7e73ea3 · BSD-2-Clause</p><p><a href="https://danifold.net/fastcluster.html">https://danifold.net/fastcluster.html</a></p><ul><li><a href="licenses/fastcluster-LICENSE.txt">fastcluster-LICENSE.txt</a></li></ul></section>
+<section><h3>NemoTextProcessing / text-processing-rs</h3><p>0.3.4 · Apache-2.0 and third-party notices</p><p><a href="https://github.com/FluidInference/text-processing-rs/tree/v0.3.4">https://github.com/FluidInference/text-processing-rs/tree/v0.3.4</a></p><ul><li><a href="licenses/TextProcessing-LICENSE.txt">TextProcessing-LICENSE.txt</a></li><li><a href="licenses/TextProcessing-NOTICE.txt">TextProcessing-NOTICE.txt</a></li><li><a href="licenses/TextProcessing-THIRD-PARTY.txt">TextProcessing-THIRD-PARTY.txt</a></li><li><a href="licenses/NemoTextProcessing-NOTICES.txt">NemoTextProcessing-NOTICES.txt</a></li><li><a href="licenses/Rust-StandardLibrary-COPYRIGHT.txt">Rust-StandardLibrary-COPYRIGHT.txt</a></li><li><a href="licenses/Rust-StandardLibrary-LICENSE-MIT.txt">Rust-StandardLibrary-LICENSE-MIT.txt</a></li><li><a href="licenses/Rust-StandardLibrary-LICENSE-APACHE.txt">Rust-StandardLibrary-LICENSE-APACHE.txt</a></li><li><a href="licenses/Rust-StandardLibrary-COPYRIGHT-library.html">Rust-StandardLibrary-COPYRIGHT-library.html</a></li><li><a href="licenses/Rust-StandardLibrary-NOTICES.txt">Rust-StandardLibrary-NOTICES.txt</a></li></ul></section>
+<h2 data-i18n="compliance.rust">Rust dependency notices</h2>
+<details><summary>adler2 2.0.1 (source lockfile) · 0BSD OR MIT OR Apache-2.0</summary><p>Copyright (C) Jonas Schievink &lt;jonasschievink@gmail.com&gt;
+   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/adler2/2.0.1">https://crates.io/crates/adler2/2.0.1</a></p><ul><li><a href="licenses/Rust-adler2-2.0.1-LICENSE-0BSD">Rust-adler2-2.0.1-LICENSE-0BSD</a></li><li><a href="licenses/Rust-adler2-2.0.1-LICENSE-APACHE">Rust-adler2-2.0.1-LICENSE-APACHE</a></li><li><a href="licenses/Rust-adler2-2.0.1-LICENSE-MIT">Rust-adler2-2.0.1-LICENSE-MIT</a></li></ul></details>
+<details><summary>anyhow 1.0.103 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/anyhow/1.0.103">https://crates.io/crates/anyhow/1.0.103</a></p><ul><li><a href="licenses/Rust-anyhow-1.0.103-LICENSE-APACHE">Rust-anyhow-1.0.103-LICENSE-APACHE</a></li><li><a href="licenses/Rust-anyhow-1.0.103-LICENSE-MIT">Rust-anyhow-1.0.103-LICENSE-MIT</a></li></ul></details>
+<details><summary>autocfg 1.5.1 (source lockfile) · Apache-2.0 OR MIT</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2018 Josh Stone
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/autocfg/1.5.1">https://crates.io/crates/autocfg/1.5.1</a></p><ul><li><a href="licenses/Rust-autocfg-1.5.1-LICENSE-APACHE">Rust-autocfg-1.5.1-LICENSE-APACHE</a></li><li><a href="licenses/Rust-autocfg-1.5.1-LICENSE-MIT">Rust-autocfg-1.5.1-LICENSE-MIT</a></li></ul></details>
+<details><summary>bimap 0.6.3 (source lockfile) · Apache-2.0/MIT</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/bimap/0.6.3">https://crates.io/crates/bimap/0.6.3</a></p><ul><li><a href="licenses/Rust-bimap-0.6.3-LICENSE_APACHE">Rust-bimap-0.6.3-LICENSE_APACHE</a></li><li><a href="licenses/Rust-bimap-0.6.3-LICENSE_MIT">Rust-bimap-0.6.3-LICENSE_MIT</a></li></ul></details>
+<details><summary>bitflags 2.13.0 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2014 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/bitflags/2.13.0">https://crates.io/crates/bitflags/2.13.0</a></p><ul><li><a href="licenses/Rust-bitflags-2.13.0-LICENSE-APACHE">Rust-bitflags-2.13.0-LICENSE-APACHE</a></li><li><a href="licenses/Rust-bitflags-2.13.0-LICENSE-MIT">Rust-bitflags-2.13.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>cfg-if 1.0.4 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2014 Alex Crichton
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/cfg-if/1.0.4">https://crates.io/crates/cfg-if/1.0.4</a></p><ul><li><a href="licenses/Rust-cfg-if-1.0.4-LICENSE-APACHE">Rust-cfg-if-1.0.4-LICENSE-APACHE</a></li><li><a href="licenses/Rust-cfg-if-1.0.4-LICENSE-MIT">Rust-cfg-if-1.0.4-LICENSE-MIT</a></li></ul></details>
+<details><summary>crc32fast 1.5.0 (source lockfile) · MIT OR Apache-2.0</summary><p>      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+      copyright notice that is included in or attached to the work
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      copyright license to reproduce, prepare Derivative Works of,
+          that You distribute, all copyright, patent, trademark, and
+      You may add Your own copyright statement to Your modifications and
+      same &quot;printed page&quot; as the copyright notice for easier
+   Copyright {yyyy} {name of copyright owner}
+Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors
+The above copyright notice and this permission notice shall be included in all</p><p><a href="https://crates.io/crates/crc32fast/1.5.0">https://crates.io/crates/crc32fast/1.5.0</a></p><ul><li><a href="licenses/Rust-crc32fast-1.5.0-LICENSE-APACHE">Rust-crc32fast-1.5.0-LICENSE-APACHE</a></li><li><a href="licenses/Rust-crc32fast-1.5.0-LICENSE-MIT">Rust-crc32fast-1.5.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>either 1.16.0 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2015
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/either/1.16.0">https://crates.io/crates/either/1.16.0</a></p><ul><li><a href="licenses/Rust-either-1.16.0-LICENSE-APACHE">Rust-either-1.16.0-LICENSE-APACHE</a></li><li><a href="licenses/Rust-either-1.16.0-LICENSE-MIT">Rust-either-1.16.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>flate2 1.1.9 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2014-2026 Alex Crichton
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/flate2/1.1.9">https://crates.io/crates/flate2/1.1.9</a></p><ul><li><a href="licenses/Rust-flate2-1.1.9-LICENSE-APACHE">Rust-flate2-1.1.9-LICENSE-APACHE</a></li><li><a href="licenses/Rust-flate2-1.1.9-LICENSE-MIT">Rust-flate2-1.1.9-LICENSE-MIT</a></li></ul></details>
+<details><summary>generic-array 1.4.3 (source lockfile) · MIT</summary><p>Copyright (c) 2015 Bartłomiej Kamiński
+The above copyright notice and this permission notice shall be included in all</p><p><a href="https://crates.io/crates/generic-array/1.4.3">https://crates.io/crates/generic-array/1.4.3</a></p><ul><li><a href="licenses/Rust-generic-array-1.4.3-LICENSE">Rust-generic-array-1.4.3-LICENSE</a></li></ul></details>
+<details><summary>getrandom 0.4.3 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2018-2026 The rust-random Project Developers
+Copyright (c) 2014 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/getrandom/0.4.3">https://crates.io/crates/getrandom/0.4.3</a></p><ul><li><a href="licenses/Rust-getrandom-0.4.3-LICENSE-APACHE">Rust-getrandom-0.4.3-LICENSE-APACHE</a></li><li><a href="licenses/Rust-getrandom-0.4.3-LICENSE-MIT">Rust-getrandom-0.4.3-LICENSE-MIT</a></li></ul></details>
+<details><summary>itertools 0.14.0 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2015
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/itertools/0.14.0">https://crates.io/crates/itertools/0.14.0</a></p><ul><li><a href="licenses/Rust-itertools-0.14.0-LICENSE-APACHE">Rust-itertools-0.14.0-LICENSE-APACHE</a></li><li><a href="licenses/Rust-itertools-0.14.0-LICENSE-MIT">Rust-itertools-0.14.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>lazy_static 1.5.0 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2010 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/lazy_static/1.5.0">https://crates.io/crates/lazy_static/1.5.0</a></p><ul><li><a href="licenses/Rust-lazy_static-1.5.0-LICENSE-APACHE">Rust-lazy_static-1.5.0-LICENSE-APACHE</a></li><li><a href="licenses/Rust-lazy_static-1.5.0-LICENSE-MIT">Rust-lazy_static-1.5.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>libc 0.2.186 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+Copyright (c) The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/libc/0.2.186">https://crates.io/crates/libc/0.2.186</a></p><ul><li><a href="licenses/Rust-libc-0.2.186-LICENSE-APACHE">Rust-libc-0.2.186-LICENSE-APACHE</a></li><li><a href="licenses/Rust-libc-0.2.186-LICENSE-MIT">Rust-libc-0.2.186-LICENSE-MIT</a></li></ul></details>
+<details><summary>memchr 2.8.3 (source lockfile) · Unlicense OR MIT</summary><p>Copyright (c) 2015 Andrew Gallant
+The above copyright notice and this permission notice shall be included in
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software under copyright law.</p><p><a href="https://crates.io/crates/memchr/2.8.3">https://crates.io/crates/memchr/2.8.3</a></p><ul><li><a href="licenses/Rust-memchr-2.8.3-COPYING">Rust-memchr-2.8.3-COPYING</a></li><li><a href="licenses/Rust-memchr-2.8.3-LICENSE-MIT">Rust-memchr-2.8.3-LICENSE-MIT</a></li><li><a href="licenses/Rust-memchr-2.8.3-UNLICENSE">Rust-memchr-2.8.3-UNLICENSE</a></li></ul></details>
+<details><summary>minimal-lexical 0.2.1 (source lockfile) · MIT/Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+The above copyright notice and this permission notice
+Copyright (c) 2009 The Go Authors. All rights reserved.
+copyright notice, this list of conditions and the following disclaimer</p><p><a href="https://crates.io/crates/minimal-lexical/0.2.1">https://crates.io/crates/minimal-lexical/0.2.1</a></p><ul><li><a href="licenses/Rust-minimal-lexical-0.2.1-LICENSE-APACHE">Rust-minimal-lexical-0.2.1-LICENSE-APACHE</a></li><li><a href="licenses/Rust-minimal-lexical-0.2.1-LICENSE-MIT">Rust-minimal-lexical-0.2.1-LICENSE-MIT</a></li><li><a href="licenses/Rust-minimal-lexical-0.2.1-LICENSE.txt">Rust-minimal-lexical-0.2.1-LICENSE.txt</a></li></ul></details>
+<details><summary>miniz_oxide 0.8.9 (source lockfile) · MIT OR Zlib OR Apache-2.0</summary><p>Copyright 2013-2014 RAD Game Tools and Valve Software
+Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+Copyright (c) 2017 Frommi
+Copyright (c) 2017-2024 oyvindln
+The above copyright notice and this permission notice shall be included in all
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+      copyright notice that is included in or attached to the work
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      copyright license to reproduce, prepare Derivative Works of,
+          that You distribute, all copyright, patent, trademark, and
+      You may add Your own copyright statement to Your modifications and
+Copyright (c) 2020 Frommi</p><p><a href="https://crates.io/crates/miniz_oxide/0.8.9">https://crates.io/crates/miniz_oxide/0.8.9</a></p><ul><li><a href="licenses/Rust-miniz_oxide-0.8.9-LICENSE">Rust-miniz_oxide-0.8.9-LICENSE</a></li><li><a href="licenses/Rust-miniz_oxide-0.8.9-LICENSE-APACHE.txt">Rust-miniz_oxide-0.8.9-LICENSE-APACHE.txt</a></li><li><a href="licenses/Rust-miniz_oxide-0.8.9-LICENSE-MIT.txt">Rust-miniz_oxide-0.8.9-LICENSE-MIT.txt</a></li><li><a href="licenses/Rust-miniz_oxide-0.8.9-LICENSE-ZLIB.txt">Rust-miniz_oxide-0.8.9-LICENSE-ZLIB.txt</a></li></ul></details>
+<details><summary>nom 7.1.3 (source lockfile) · MIT</summary><p>Copyright (c) 2014-2019 Geoffroy Couprie
+The above copyright notice and this permission notice shall be</p><p><a href="https://crates.io/crates/nom/7.1.3">https://crates.io/crates/nom/7.1.3</a></p><ul><li><a href="licenses/Rust-nom-7.1.3-LICENSE">Rust-nom-7.1.3-LICENSE</a></li></ul></details>
+<details><summary>num-traits 0.2.19 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+Copyright (c) 2014 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/num-traits/0.2.19">https://crates.io/crates/num-traits/0.2.19</a></p><ul><li><a href="licenses/Rust-num-traits-0.2.19-LICENSE-APACHE">Rust-num-traits-0.2.19-LICENSE-APACHE</a></li><li><a href="licenses/Rust-num-traits-0.2.19-LICENSE-MIT">Rust-num-traits-0.2.19-LICENSE-MIT</a></li></ul></details>
+<details><summary>ordered-float 5.3.0 (source lockfile) · MIT</summary><p>Copyright (c) 2015 Jonathan Reem
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/ordered-float/5.3.0">https://crates.io/crates/ordered-float/5.3.0</a></p><ul><li><a href="licenses/Rust-ordered-float-5.3.0-LICENSE-MIT">Rust-ordered-float-5.3.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>ppv-lite86 0.2.21 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright 2019 The CryptoCorrosion Contributors
+Copyright (c) 2019 The CryptoCorrosion Contributors
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/ppv-lite86/0.2.21">https://crates.io/crates/ppv-lite86/0.2.21</a></p><ul><li><a href="licenses/Rust-ppv-lite86-0.2.21-LICENSE-APACHE">Rust-ppv-lite86-0.2.21-LICENSE-APACHE</a></li><li><a href="licenses/Rust-ppv-lite86-0.2.21-LICENSE-MIT">Rust-ppv-lite86-0.2.21-LICENSE-MIT</a></li></ul></details>
+<details><summary>proc-macro2 1.0.106 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/proc-macro2/1.0.106">https://crates.io/crates/proc-macro2/1.0.106</a></p><ul><li><a href="licenses/Rust-proc-macro2-1.0.106-LICENSE-APACHE">Rust-proc-macro2-1.0.106-LICENSE-APACHE</a></li><li><a href="licenses/Rust-proc-macro2-1.0.106-LICENSE-MIT">Rust-proc-macro2-1.0.106-LICENSE-MIT</a></li></ul></details>
+<details><summary>quote 1.0.46 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/quote/1.0.46">https://crates.io/crates/quote/1.0.46</a></p><ul><li><a href="licenses/Rust-quote-1.0.46-LICENSE-APACHE">Rust-quote-1.0.46-LICENSE-APACHE</a></li><li><a href="licenses/Rust-quote-1.0.46-LICENSE-MIT">Rust-quote-1.0.46-LICENSE-MIT</a></li></ul></details>
+<details><summary>rand 0.9.4 (source lockfile) · MIT OR Apache-2.0</summary><p>Copyrights in the Rand project are retained by their contributors. No
+copyright assignment is required to contribute to the Rand project.
+   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+Copyright 2018 Developers of the Rand project
+Copyright (c) 2014 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/rand/0.9.4">https://crates.io/crates/rand/0.9.4</a></p><ul><li><a href="licenses/Rust-rand-0.9.4-COPYRIGHT">Rust-rand-0.9.4-COPYRIGHT</a></li><li><a href="licenses/Rust-rand-0.9.4-LICENSE-APACHE">Rust-rand-0.9.4-LICENSE-APACHE</a></li><li><a href="licenses/Rust-rand-0.9.4-LICENSE-MIT">Rust-rand-0.9.4-LICENSE-MIT</a></li></ul></details>
+<details><summary>rand_chacha 0.9.0 (source lockfile) · MIT OR Apache-2.0</summary><p>Copyrights in the Rand project are retained by their contributors. No
+copyright assignment is required to contribute to the Rand project.
+   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+Copyright 2018 Developers of the Rand project
+Copyright (c) 2014 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/rand_chacha/0.9.0">https://crates.io/crates/rand_chacha/0.9.0</a></p><ul><li><a href="licenses/Rust-rand_chacha-0.9.0-COPYRIGHT">Rust-rand_chacha-0.9.0-COPYRIGHT</a></li><li><a href="licenses/Rust-rand_chacha-0.9.0-LICENSE-APACHE">Rust-rand_chacha-0.9.0-LICENSE-APACHE</a></li><li><a href="licenses/Rust-rand_chacha-0.9.0-LICENSE-MIT">Rust-rand_chacha-0.9.0-LICENSE-MIT</a></li></ul></details>
+<details><summary>rand_core 0.9.5 (source lockfile) · MIT OR Apache-2.0</summary><p>Copyrights in the Rand project are retained by their contributors. No
+copyright assignment is required to contribute to the Rand project.
+   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright 2018 Developers of the Rand project
+Copyright (c) 2014 The Rust Project Developers
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/rand_core/0.9.5">https://crates.io/crates/rand_core/0.9.5</a></p><ul><li><a href="licenses/Rust-rand_core-0.9.5-COPYRIGHT">Rust-rand_core-0.9.5-COPYRIGHT</a></li><li><a href="licenses/Rust-rand_core-0.9.5-LICENSE-APACHE">Rust-rand_core-0.9.5-LICENSE-APACHE</a></li><li><a href="licenses/Rust-rand_core-0.9.5-LICENSE-MIT">Rust-rand_core-0.9.5-LICENSE-MIT</a></li></ul></details>
+<details><summary>rustfst 1.3.1 (source lockfile) · MIT/Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright [yyyy] [name of copyright owner]
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/rustfst/1.3.1">https://crates.io/crates/rustfst/1.3.1</a></p><ul><li><a href="licenses/Rust-rustfst-1.3.1-LICENSE">Rust-rustfst-1.3.1-LICENSE</a></li><li><a href="licenses/Rust-rustfst-1.3.1-LICENSE-APACHE">Rust-rustfst-1.3.1-LICENSE-APACHE</a></li><li><a href="licenses/Rust-rustfst-1.3.1-LICENSE-MIT">Rust-rustfst-1.3.1-LICENSE-MIT</a></li></ul></details>
+<details><summary>rustversion 1.0.23 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/rustversion/1.0.23">https://crates.io/crates/rustversion/1.0.23</a></p><ul><li><a href="licenses/Rust-rustversion-1.0.23-LICENSE-APACHE">Rust-rustversion-1.0.23-LICENSE-APACHE</a></li><li><a href="licenses/Rust-rustversion-1.0.23-LICENSE-MIT">Rust-rustversion-1.0.23-LICENSE-MIT</a></li></ul></details>
+<details><summary>serde 1.0.228 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/serde/1.0.228">https://crates.io/crates/serde/1.0.228</a></p><ul><li><a href="licenses/Rust-serde-1.0.228-LICENSE-APACHE">Rust-serde-1.0.228-LICENSE-APACHE</a></li><li><a href="licenses/Rust-serde-1.0.228-LICENSE-MIT">Rust-serde-1.0.228-LICENSE-MIT</a></li></ul></details>
+<details><summary>serde_core 1.0.228 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/serde_core/1.0.228">https://crates.io/crates/serde_core/1.0.228</a></p><ul><li><a href="licenses/Rust-serde_core-1.0.228-LICENSE-APACHE">Rust-serde_core-1.0.228-LICENSE-APACHE</a></li><li><a href="licenses/Rust-serde_core-1.0.228-LICENSE-MIT">Rust-serde_core-1.0.228-LICENSE-MIT</a></li></ul></details>
+<details><summary>serde_derive 1.0.228 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/serde_derive/1.0.228">https://crates.io/crates/serde_derive/1.0.228</a></p><ul><li><a href="licenses/Rust-serde_derive-1.0.228-LICENSE-APACHE">Rust-serde_derive-1.0.228-LICENSE-APACHE</a></li><li><a href="licenses/Rust-serde_derive-1.0.228-LICENSE-MIT">Rust-serde_derive-1.0.228-LICENSE-MIT</a></li></ul></details>
+<details><summary>simd-adler32 0.3.9 (source lockfile) · MIT</summary><p>Copyright (c) [2021] [Marvin Countryman]
+The above copyright notice and this permission notice shall be included in all</p><p><a href="https://crates.io/crates/simd-adler32/0.3.9">https://crates.io/crates/simd-adler32/0.3.9</a></p><ul><li><a href="licenses/Rust-simd-adler32-0.3.9-LICENSE.txt">Rust-simd-adler32-0.3.9-LICENSE.txt</a></li></ul></details>
+<details><summary>superslice 1.0.0 (source lockfile) · Apache-2.0</summary><p>      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+      copyright notice that is included in or attached to the work
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      copyright license to reproduce, prepare Derivative Works of,
+          that You distribute, all copyright, patent, trademark, and
+      You may add Your own copyright statement to Your modifications and
+      same &quot;printed page&quot; as the copyright notice for easier
+   Copyright [yyyy] [name of copyright owner]</p><p><a href="https://crates.io/crates/superslice/1.0.0">https://crates.io/crates/superslice/1.0.0</a></p><ul><li><a href="licenses/Rust-superslice-1.0.0-LICENCE">Rust-superslice-1.0.0-LICENCE</a></li></ul></details>
+<details><summary>syn 2.0.118 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/syn/2.0.118">https://crates.io/crates/syn/2.0.118</a></p><ul><li><a href="licenses/Rust-syn-2.0.118-LICENSE-APACHE">Rust-syn-2.0.118-LICENSE-APACHE</a></li><li><a href="licenses/Rust-syn-2.0.118-LICENSE-MIT">Rust-syn-2.0.118-LICENSE-MIT</a></li></ul></details>
+<details><summary>typenum 1.20.1 (source lockfile) · MIT OR Apache-2.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+   same &quot;printed page&quot; as the copyright notice for easier
+Copyright 2014 Paho Lurie-Gregg
+Copyright (c) 2014 Paho Lurie-Gregg
+The above copyright notice and this permission notice shall be included in all</p><p><a href="https://crates.io/crates/typenum/1.20.1">https://crates.io/crates/typenum/1.20.1</a></p><ul><li><a href="licenses/Rust-typenum-1.20.1-LICENSE">Rust-typenum-1.20.1-LICENSE</a></li><li><a href="licenses/Rust-typenum-1.20.1-LICENSE-APACHE">Rust-typenum-1.20.1-LICENSE-APACHE</a></li><li><a href="licenses/Rust-typenum-1.20.1-LICENSE-MIT">Rust-typenum-1.20.1-LICENSE-MIT</a></li></ul></details>
+<details><summary>unicode-ident 1.0.24 (source lockfile) · (MIT OR Apache-2.0) AND Unicode-3.0</summary><p>   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+   copyright notice that is included in or attached to the work
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+2. Grant of Copyright License. Subject to the terms and conditions of
+   copyright license to reproduce, prepare Derivative Works of,
+       that You distribute, all copyright, patent, trademark, and
+   You may add Your own copyright statement to Your modifications and
+The above copyright notice and this permission notice
+Copyright © 1991-2023 Unicode, Inc.
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+Except as contained in this notice, the name of a copyright holder shall
+authorization of the copyright holder.</p><p><a href="https://crates.io/crates/unicode-ident/1.0.24">https://crates.io/crates/unicode-ident/1.0.24</a></p><ul><li><a href="licenses/Rust-unicode-ident-1.0.24-LICENSE-APACHE">Rust-unicode-ident-1.0.24-LICENSE-APACHE</a></li><li><a href="licenses/Rust-unicode-ident-1.0.24-LICENSE-MIT">Rust-unicode-ident-1.0.24-LICENSE-MIT</a></li><li><a href="licenses/Rust-unicode-ident-1.0.24-LICENSE-UNICODE">Rust-unicode-ident-1.0.24-LICENSE-UNICODE</a></li></ul></details>
+<details><summary>zerocopy 0.8.53 (source lockfile) · BSD-2-Clause OR Apache-2.0 OR MIT</summary><p>      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+      copyright notice that is included in or attached to the work
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      copyright license to reproduce, prepare Derivative Works of,
+          that You distribute, all copyright, patent, trademark, and
+      You may add Your own copyright statement to Your modifications and
+      same &quot;printed page&quot; as the copyright notice for easier
+   Copyright 2023 The Fuchsia Authors
+Copyright 2019 The Fuchsia Authors.
+copyright notice, this list of conditions and the following disclaimer
+Copyright 2023 The Fuchsia Authors
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/zerocopy/0.8.53">https://crates.io/crates/zerocopy/0.8.53</a></p><ul><li><a href="licenses/Rust-zerocopy-0.8.53-LICENSE-APACHE">Rust-zerocopy-0.8.53-LICENSE-APACHE</a></li><li><a href="licenses/Rust-zerocopy-0.8.53-LICENSE-BSD">Rust-zerocopy-0.8.53-LICENSE-BSD</a></li><li><a href="licenses/Rust-zerocopy-0.8.53-LICENSE-MIT">Rust-zerocopy-0.8.53-LICENSE-MIT</a></li></ul></details>
+<details><summary>zerocopy-derive 0.8.53 (source lockfile) · BSD-2-Clause OR Apache-2.0 OR MIT</summary><p>      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+      copyright notice that is included in or attached to the work
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      copyright license to reproduce, prepare Derivative Works of,
+          that You distribute, all copyright, patent, trademark, and
+      You may add Your own copyright statement to Your modifications and
+      same &quot;printed page&quot; as the copyright notice for easier
+   Copyright 2023 The Fuchsia Authors
+Copyright 2019 The Fuchsia Authors.
+copyright notice, this list of conditions and the following disclaimer
+Copyright 2023 The Fuchsia Authors
+The above copyright notice and this permission notice</p><p><a href="https://crates.io/crates/zerocopy-derive/0.8.53">https://crates.io/crates/zerocopy-derive/0.8.53</a></p><ul><li><a href="licenses/Rust-zerocopy-derive-0.8.53-LICENSE-APACHE">Rust-zerocopy-derive-0.8.53-LICENSE-APACHE</a></li><li><a href="licenses/Rust-zerocopy-derive-0.8.53-LICENSE-BSD">Rust-zerocopy-derive-0.8.53-LICENSE-BSD</a></li><li><a href="licenses/Rust-zerocopy-derive-0.8.53-LICENSE-MIT">Rust-zerocopy-derive-0.8.53-LICENSE-MIT</a></li></ul></details>
+</section></div></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
+        <span class="logo-text">HOMEROS</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="third-party-licenses.html" data-i18n="compliance.title">Third-party licenses</a></li>
+        <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+        <li><a href="support.html" data-i18n="footer.support">Support</a></li>
+        <li><a href="releases.html" data-i18n="release.title">Release notes</a></li>
+        <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+      </ul>
+      <div class="footer-meta">
+        <select class="lang-select" aria-label="Language" data-i18n-attr="aria-label:common.languageLabel">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="tr">TR</option>
+        </select>
+        <span data-copyright>© 2026 HOMEROS. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="locales/en.js"></script>
+  <script src="locales/de.js"></script>
+  <script src="locales/tr.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/releases.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

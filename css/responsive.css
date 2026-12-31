@@ -61,6 +61,7 @@
     transform: translateY(-8px);
     opacity: 0;
     pointer-events: none;
+    visibility: hidden;
     transition: transform 0.15s ease, opacity 0.15s ease;
   }
 
@@ -68,6 +69,7 @@
     transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
+    visibility: visible;
   }
 
   .nav-links a {
@@ -99,6 +101,19 @@
 }
 
 @media (max-width: 480px) {
+  .nav-inner {
+    padding: 0 0.75rem;
+    gap: 0.4rem;
+  }
+
+  .nav-actions, .logo {
+    gap: 0.35rem;
+  }
+
+  .logo-text {
+    font-size: 0.95rem;
+  }
+
   .phone {
     width: 100%;
     max-width: 280px;

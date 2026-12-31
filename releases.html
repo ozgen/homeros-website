@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-i18n-title="meta.releasesTitle" data-i18n-description="meta.releasesDescription">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Release notes — HOMEROS</title>
+  <meta name="description" content="Published app versions and their changes, listed separately for iOS and Android.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="./releases.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Release notes — HOMEROS">
+  <meta property="og:description" content="Published app versions and their changes, listed separately for iOS and Android.">
+  <meta property="og:image" content="assets/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
+        <span class="logo-text">HOMEROS</span>
+      </a>
+      <nav aria-label="Primary" data-i18n-attr="aria-label:common.primaryNav">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="releases.html" aria-current="page" data-i18n="release.title">Release notes</a></li>
+          <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <select class="lang-select" id="lang-select" aria-label="Language" data-i18n-attr="aria-label:common.languageLabel">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="tr">TR</option>
+        </select>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg aria-hidden="true" focusable="false" class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-i18n-attr="aria-label:common.menuOpen">
+          <svg aria-hidden="true" focusable="false" class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <section class="page-banner">
+        <h1 data-i18n="release.title">Release notes</h1>
+        <p data-i18n="release.subtitle">Published app versions and their changes, listed separately for iOS and Android.</p>
+      </section>
+      <section>
+        <h2 data-i18n="release.platformStatus">Platform status</h2>
+        <div class="hero-actions">
+          <div data-platform-release="ios"><p class="platform-status">iOS — <span data-i18n="release.statuses.coming-soon">Coming soon</span></p></div>
+          <div data-platform-release="android"><p class="platform-status">Android — <span data-i18n="release.statuses.coming-soon">Coming soon</span></p></div>
+        </div>
+      </section>
+      <section class="legal-content">
+        <h2 data-i18n="release.history">Release history</h2>
+        <p id="release-empty" data-i18n="release.empty">No public releases have been announced yet.</p>
+        <div id="release-notes"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.png" alt="HOMEROS logo" class="logo-mark" data-i18n-attr="alt:common.logoAlt" width="34" height="34">
+        <span class="logo-text">HOMEROS</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="third-party-licenses.html" data-i18n="compliance.title">Third-party licenses</a></li>
+        <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+        <li><a href="support.html" data-i18n="footer.support">Support</a></li>
+        <li><a href="releases.html" aria-current="page" data-i18n="release.title">Release notes</a></li>
+        <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+      </ul>
+      <div class="footer-meta">
+        <select class="lang-select" aria-label="Language" data-i18n-attr="aria-label:common.languageLabel">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="tr">TR</option>
+        </select>
+        <span data-copyright>© 2026 HOMEROS. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="locales/en.js"></script>
+  <script src="locales/de.js"></script>
+  <script src="locales/tr.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/releases.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

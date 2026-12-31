@@ -79,8 +79,8 @@
     var toggle = document.getElementById("menu-toggle");
     var nav = document.getElementById("nav-links");
     if (!toggle || !nav) return;
-    toggle.addEventListener("click", function () {
-      var isOpen = nav.classList.toggle("is-open");
+    function setMenuOpen(isOpen) {
+      nav.classList.toggle("is-open", isOpen);
       toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
       var openIcon = toggle.querySelector(".icon-menu");
       var closeIcon = toggle.querySelector(".icon-close");
@@ -91,12 +91,21 @@
       if (window.HomerosI18n) {
         toggle.setAttribute("aria-label", window.HomerosI18n.t(isOpen ? "common.menuClose" : "common.menuOpen"));
       }
+    }
+    toggle.addEventListener("click", function () {
+      setMenuOpen(toggle.getAttribute("aria-expanded") !== "true");
     });
     nav.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", function () { setMenuOpen(false); });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        setMenuOpen(false);
+        toggle.focus();
+      }
+    });
+    document.addEventListener("homeros:langchange", function () {
+      setMenuOpen(toggle.getAttribute("aria-expanded") === "true");
     });
   }
 
@@ -105,18 +114,6 @@
     if (!el || !window.HomerosI18n) return;
     var template = window.HomerosI18n.t("footer.copyright");
     el.textContent = template.replace("{year}", String(new Date().getFullYear()));
-  }
-
-  function initAppStoreCta() {
-    var cfg = window.HOMEROS_CONFIG || {};
-    var el = document.querySelector("[data-appstore-cta]");
-    if (!el || !cfg.appStoreUrl) return;
-    var link = document.createElement("a");
-    link.className = el.className.replace("btn-disabled", "btn-primary");
-    link.href = cfg.appStoreUrl;
-    link.textContent = el.textContent;
-    link.setAttribute("rel", "noopener");
-    el.replaceWith(link);
   }
 
   function initEmailLinks() {
@@ -137,12 +134,13 @@
     initTheme();
     initLanguageSelect();
     initMobileMenu();
-    initAppStoreCta();
+    window.HomerosRelease.render();
     initEmailLinks();
     updateFooterYear();
     document.addEventListener("homeros:langchange", function () {
       updateThemeToggleLabel();
       updateFooterYear();
+      window.HomerosRelease.render();
     });
   });
 })();
